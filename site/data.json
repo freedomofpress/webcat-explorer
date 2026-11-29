@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-11-28T04:24:49.745Z",
+ "generated_at": "2026-11-29T04:25:21.818Z",
  "block": {
   "chain_id": "webcat-test-02",
-  "height": "393839",
-  "time": "2026-11-28T04:00:21.390775122Z",
-  "app_hash": "014e0e024d8b60559b4e56083446467d48b613d82f3aef444e0cc50e32cc913e",
+  "height": "395255",
+  "time": "2026-11-29T04:00:53.224376892Z",
+  "app_hash": "1cbea516909ff3ccc5e37f2d7828235d5375c618acfa7e3ec38328fbb1bd5b5f",
   "canonical_root_hash": "1edbb7ce0473fa267f295781113829bf890ebb074772a96258a09d000da719cd",
   "signed_power": "3/3"
  },
  "logs": {
   "https://seasalp.glasklar.is": {
-   "size": 85046,
-   "fetched_at": 1795838840
+   "size": 85538,
+   "fetched_at": 1795925246
   },
   "https://test.sigsum.org/barreleye": {
-   "size": 284526,
-   "fetched_at": 1795838843
+   "size": 284593,
+   "fetched_at": 1795925250
   },
   "https://ginkgo.tlog.mullvad.net": {
-   "size": 7231,
-   "fetched_at": 1795838845
+   "size": 7354,
+   "fetched_at": 1795925252
   }
  },
  "index": [
   {
    "log": "log2025-1",
    "url": "https://log2025-1.rekor.sigstore.dev/api/v2",
-   "entries": 220688896,
-   "newest": 1795838845,
-   "updated": 1795838860
+   "entries": 222513664,
+   "newest": 1795925253,
+   "updated": 1795925269
   },
   {
    "log": "rekor-v1",
@@ -678,7 +678,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 7231,
+        "size": 7354,
         "leaves": [
          [
           3552,
@@ -688,7 +688,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 85046,
+        "size": 85538,
         "leaves": [
          [
           58866,
@@ -927,7 +927,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 284526,
+        "size": 284593,
         "leaves": [
          [
           239075,
@@ -999,7 +999,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 284526,
+        "size": 284593,
         "leaves": [
          [
           161799,
@@ -1060,7 +1060,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 284526,
+        "size": 284593,
         "leaves": [
          [
           204430,
@@ -1201,7 +1201,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 7231,
+        "size": 7354,
         "leaves": [
          [
           3732,
@@ -1247,7 +1247,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 85046,
+        "size": 85538,
         "leaves": [
          [
           60281,
@@ -1344,7 +1344,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 7231,
+        "size": 7354,
         "leaves": [
          [
           4447,
@@ -1358,7 +1358,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 85046,
+        "size": 85538,
         "leaves": [
          [
           67013,
@@ -1820,8 +1820,104 @@
       ]
      },
      "history": {
-      "total": 78,
+      "total": 82,
       "entries": [
+       {
+        "log": "rekor-v1",
+        "log_index": 3929083005,
+        "time": 1794843627,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "Vercel + WEBCAT",
+         "1.3.6.1.4.1.57264.1.5": "tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/tinfoilsh",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:tinfoilsh/verification-center:ref:refs/heads/main"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=3929083005"
+       },
+       {
+        "log": "rekor-v1",
+        "log_index": 3928834172,
+        "time": 1794842877,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/fix/verification-brand-colors",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "Vercel + WEBCAT",
+         "1.3.6.1.4.1.57264.1.5": "tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/fix/verification-brand-colors",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/fix/verification-brand-colors",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/fix/verification-brand-colors",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/tinfoilsh",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/fix/verification-brand-colors",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:tinfoilsh/verification-center:ref:refs/heads/fix/verification-brand-colors"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=3928834172"
+       },
+       {
+        "log": "rekor-v1",
+        "log_index": 3928687217,
+        "time": 1794842503,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/feat/squircle-corners",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "Vercel + WEBCAT",
+         "1.3.6.1.4.1.57264.1.5": "tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/feat/squircle-corners",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/feat/squircle-corners",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/feat/squircle-corners",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/tinfoilsh",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/feat/squircle-corners",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:tinfoilsh/verification-center:ref:refs/heads/feat/squircle-corners"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=3928687217"
+       },
+       {
+        "log": "rekor-v1",
+        "log_index": 3928515505,
+        "time": 1794842069,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/fix/verification-brand-colors",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "Vercel + WEBCAT",
+         "1.3.6.1.4.1.57264.1.5": "tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/fix/verification-brand-colors",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/fix/verification-brand-colors",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/fix/verification-brand-colors",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/tinfoilsh",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/fix/verification-brand-colors",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:tinfoilsh/verification-center:ref:refs/heads/fix/verification-brand-colors"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=3928515505"
+       },
        {
         "log": "rekor-v1",
         "log_index": 3764850577,
