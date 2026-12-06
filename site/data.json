@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-05T04:24:22.386Z",
+ "generated_at": "2026-12-06T04:24:25.193Z",
  "block": {
   "chain_id": "webcat-test-02",
-  "height": "403750",
-  "time": "2026-12-05T04:00:44.394692132Z",
-  "app_hash": "22682a4dd09b0e734a5e4e356cadb8e8eeeb30a18e7c2a00eaf0185676e99359",
+  "height": "405166",
+  "time": "2026-12-06T04:00:22.864407274Z",
+  "app_hash": "32ce13ad0e8bed5a5dc608ac46d94e5dcf21d747ff5b08e30ab699ec34f0fd59",
   "canonical_root_hash": "075ea807e4f364c0bc6da59643e2d15f59c817c2aa617226ef04fe39c9524523",
   "signed_power": "3/3"
  },
  "logs": {
   "https://seasalp.glasklar.is": {
-   "size": 88308,
-   "fetched_at": 1796443623
+   "size": 88745,
+   "fetched_at": 1796530023
   },
   "https://test.sigsum.org/barreleye": {
-   "size": 288778,
-   "fetched_at": 1796443628
+   "size": 288853,
+   "fetched_at": 1796530026
   },
   "https://ginkgo.tlog.mullvad.net": {
-   "size": 8032,
-   "fetched_at": 1796443630
+   "size": 8152,
+   "fetched_at": 1796530028
   }
  },
  "index": [
   {
    "log": "log2025-1",
    "url": "https://log2025-1.rekor.sigstore.dev/api/v2",
-   "entries": 232996096,
-   "newest": 1796443630,
-   "updated": 1796443651
+   "entries": 234762240,
+   "newest": 1796530029,
+   "updated": 1796530045
   },
   {
    "log": "rekor-v1",
@@ -701,7 +701,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8032,
+        "size": 8152,
         "leaves": [
          [
           3552,
@@ -711,7 +711,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 88308,
+        "size": 88745,
         "leaves": [
          [
           58866,
@@ -1064,7 +1064,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 288778,
+        "size": 288853,
         "leaves": [
          [
           239075,
@@ -1136,7 +1136,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 288778,
+        "size": 288853,
         "leaves": [
          [
           161799,
@@ -1197,7 +1197,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 288778,
+        "size": 288853,
         "leaves": [
          [
           204430,
@@ -1338,7 +1338,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8032,
+        "size": 8152,
         "leaves": [
          [
           3732,
@@ -1384,7 +1384,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 88308,
+        "size": 88745,
         "leaves": [
          [
           60281,
@@ -1481,7 +1481,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8032,
+        "size": 8152,
         "leaves": [
          [
           4447,
@@ -1495,7 +1495,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 88308,
+        "size": 88745,
         "leaves": [
          [
           67013,
@@ -1574,6 +1574,10 @@
      "by_hash": {
       "current": [
        {
+        "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
+       },
+       {
         "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
        },
@@ -1584,10 +1588,6 @@
        {
         "uuid": "108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6"
-       },
-       {
-        "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
        }
       ],
       "previous": [
@@ -1908,32 +1908,32 @@
    },
    "manifest": {
     "name": "https://github.com/tinfoilsh/verification-center",
-    "version": "148ec07af1f87e54870743771e64a6a1e40ec8ed",
+    "version": "e8583dd6349b8c1f929c9e0ef9a4648b3373520f",
     "files": 38,
     "wasm": 0,
     "default_csp": "default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self';",
     "extra_csp": 0
    },
-   "valid_until": 1810622015,
+   "valid_until": 1812047938,
    "transparency": {
     "sigstore": {
      "signers": [
       {
        "issuer": "https://token.actions.githubusercontent.com",
-       "build_signer": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/chore/tinfoil-js-v2.0.0-rc.4",
+       "build_signer": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
        "runner": "github-hosted",
        "repo": "https://github.com/tinfoilsh/verification-center",
-       "sha": "148ec07af1f87e54870743771e64a6a1e40ec8ed",
-       "ref": "refs/heads/chore/tinfoil-js-v2.0.0-rc.4",
-       "build_config": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/chore/tinfoil-js-v2.0.0-rc.4",
+       "sha": "e8583dd6349b8c1f929c9e0ef9a4648b3373520f",
+       "ref": "refs/heads/main",
+       "build_config": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
        "trigger": "push",
-       "run": "https://github.com/tinfoilsh/verification-center/actions/runs/44472346375/attempts/1",
-       "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/chore/tinfoil-js-v2.0.0-rc.4",
+       "run": "https://github.com/tinfoilsh/verification-center/actions/runs/47554721403/attempts/1",
+       "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
        "identity_kind": "uri",
-       "not_before": "2026-11-19T06:33:35.000Z",
+       "not_before": "2026-12-05T18:38:58.000Z",
        "workflow": {
         "repo": "https://github.com/tinfoilsh/verification-center",
-        "file": "https://github.com/tinfoilsh/verification-center/blob/refs/heads/chore/tinfoil-js-v2.0.0-rc.4/.github/workflows/vercel.yaml",
+        "file": "https://github.com/tinfoilsh/verification-center/blob/refs/heads/main/.github/workflows/vercel.yaml",
         "runs": "https://github.com/tinfoilsh/verification-center/actions/workflows/vercel.yaml"
        }
       }
@@ -1941,18 +1941,18 @@
      "entries": [
       {
        "log_url": "https://rekor.sigstore.dev",
-       "log_index": "3989275691",
-       "integrated_time": "1795070015",
-       "search_url": "https://search.sigstore.dev/?logIndex=3989275691",
-       "uuid": "108e9186e8c5677abdd6463667a62d483435f44cf77935d016318b38fb1dc51758aabc90d5d3c83b",
+       "log_index": "4273744731",
+       "integrated_time": "1796495938",
+       "search_url": "https://search.sigstore.dev/?logIndex=4273744731",
+       "uuid": "108e9186e8c5677a21d473330bd6dde2b316699bd6c8164ebe4e47e0fe4480645892c629838e174e",
        "found": true
       }
      ],
      "by_hash": {
       "current": [
        {
-        "uuid": "108e9186e8c5677abdd6463667a62d483435f44cf77935d016318b38fb1dc51758aabc90d5d3c83b",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677abdd6463667a62d483435f44cf77935d016318b38fb1dc51758aabc90d5d3c83b"
+        "uuid": "108e9186e8c5677a21d473330bd6dde2b316699bd6c8164ebe4e47e0fe4480645892c629838e174e",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a21d473330bd6dde2b316699bd6c8164ebe4e47e0fe4480645892c629838e174e"
        }
       ]
      },
@@ -3917,7 +3917,7 @@
      }
     }
    },
-   "signed_at": 1795070015
+   "signed_at": 1796495938
   },
   {
    "host": "verification-center.tinfoil.sh",
