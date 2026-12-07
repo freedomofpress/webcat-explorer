@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-06T04:24:25.193Z",
+ "generated_at": "2026-12-07T04:27:45.200Z",
  "block": {
   "chain_id": "webcat-test-02",
-  "height": "405166",
-  "time": "2026-12-06T04:00:22.864407274Z",
-  "app_hash": "32ce13ad0e8bed5a5dc608ac46d94e5dcf21d747ff5b08e30ab699ec34f0fd59",
+  "height": "406582",
+  "time": "2026-12-07T04:00:25.803404559Z",
+  "app_hash": "2cc66f71405c52de6528f7a2756e349e70fe8fd7890ea636df9a380488cdb402",
   "canonical_root_hash": "075ea807e4f364c0bc6da59643e2d15f59c817c2aa617226ef04fe39c9524523",
   "signed_power": "3/3"
  },
  "logs": {
   "https://seasalp.glasklar.is": {
-   "size": 88745,
-   "fetched_at": 1796530023
+   "size": 89223,
+   "fetched_at": 1796616423
   },
   "https://test.sigsum.org/barreleye": {
-   "size": 288853,
-   "fetched_at": 1796530026
+   "size": 289054,
+   "fetched_at": 1796616427
   },
   "https://ginkgo.tlog.mullvad.net": {
-   "size": 8152,
-   "fetched_at": 1796530028
+   "size": 8271,
+   "fetched_at": 1796616429
   }
  },
  "index": [
   {
    "log": "log2025-1",
    "url": "https://log2025-1.rekor.sigstore.dev/api/v2",
-   "entries": 234762240,
-   "newest": 1796530029,
-   "updated": 1796530045
+   "entries": 236515328,
+   "newest": 1796616429,
+   "updated": 1796616446
   },
   {
    "log": "rekor-v1",
    "url": "https://rekor.sigstore.dev",
-   "entries": 3839354040,
-   "newest": 1794505228,
-   "updated": 1795511456
+   "entries": 4162319808,
+   "newest": 1795861907,
+   "updated": 1796576106
   }
  ],
  "sites": [
@@ -68,7 +68,7 @@
     "default_csp": "default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; img-src * blob: data:; connect-src * blob:; font-src 'self' data: ; media-src * blob: data:; child-src blob: data:; worker-src 'self'; frame-src blob: data:; form-action 'self'; manifest-src 'self'; frame-ancestors 'self'",
     "extra_csp": 0
    },
-   "valid_until": 1801195868,
+   "valid_until": 1801800658,
    "transparency": {
     "sigstore": {
      "signers": [
@@ -77,14 +77,14 @@
        "build_signer": "https://github.com/freedomofpress/webcat-demo-element/.github/workflows/build.yml@refs/heads/main",
        "runner": "github-hosted",
        "repo": "https://github.com/freedomofpress/webcat-demo-element",
-       "sha": "47f7ed6e2726dc3cf25f45368cb211b696108f5b",
+       "sha": "d4b0abdce47b2f6f4af344147e8011741c8f3cd8",
        "ref": "refs/heads/main",
        "build_config": "https://github.com/freedomofpress/webcat-demo-element/.github/workflows/build.yml@refs/heads/main",
        "trigger": "schedule",
-       "run": "https://github.com/freedomofpress/webcat-demo-element/actions/runs/46351589278/attempts/1",
+       "run": "https://github.com/freedomofpress/webcat-demo-element/actions/runs/47747381614/attempts/1",
        "identity": "https://github.com/freedomofpress/webcat-demo-element/.github/workflows/build.yml@refs/heads/main",
        "identity_kind": "uri",
-       "not_before": "2026-11-30T04:11:08.000Z",
+       "not_before": "2026-12-07T04:10:58.000Z",
        "workflow": {
         "repo": "https://github.com/freedomofpress/webcat-demo-element",
         "file": "https://github.com/freedomofpress/webcat-demo-element/blob/refs/heads/main/.github/workflows/build.yml",
@@ -95,7 +95,7 @@
      "entries": [
       {
        "log_url": "https://log2025-1.rekor.sigstore.dev",
-       "log_index": "224346691",
+       "log_index": "236520247",
        "found": null
       }
      ],
@@ -393,7 +393,7 @@
      }
     }
    },
-   "signed_at": 1796011868
+   "signed_at": 1796616658
   },
   {
    "host": "enrollment-error.demo.webcat.tech",
@@ -701,7 +701,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8152,
+        "size": 8271,
         "leaves": [
          [
           3552,
@@ -711,7 +711,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 88745,
+        "size": 89223,
         "leaves": [
          [
           58866,
@@ -743,13 +743,13 @@
    },
    "manifest": {
     "name": "https://github.com/clawdbotatg/instant-wallet-apps",
-    "version": "2026.12.3.2+da77eb9",
-    "files": 20,
+    "version": "2026.12.6.7+38e8bed",
+    "files": 28,
     "wasm": 0,
     "default_csp": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src https: wss:; manifest-src 'self'; frame-src 'none'; object-src 'none'; worker-src 'none'; form-action 'none'; base-uri 'none'",
     "extra_csp": 0
    },
-   "valid_until": 1811889231,
+   "valid_until": 1812150891,
    "transparency": {
     "sigstore": {
      "signers": [
@@ -758,14 +758,14 @@
        "build_signer": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
        "runner": "github-hosted",
        "repo": "https://github.com/clawdbotatg/instant-wallet-apps",
-       "sha": "da77eb90737241654242bdf2f02e7fecde90e8e5",
+       "sha": "38e8bed7e470d2dd7fd05cfc74dc563b6384a9e7",
        "ref": "refs/heads/main",
        "build_config": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
        "trigger": "push",
-       "run": "https://github.com/clawdbotatg/instant-wallet-apps/actions/runs/47218510610/attempts/1",
+       "run": "https://github.com/clawdbotatg/instant-wallet-apps/actions/runs/47714958798/attempts/1",
        "identity": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
        "identity_kind": "uri",
-       "not_before": "2026-12-03T22:33:51.000Z",
+       "not_before": "2026-12-06T23:14:51.000Z",
        "workflow": {
         "repo": "https://github.com/clawdbotatg/instant-wallet-apps",
         "file": "https://github.com/clawdbotatg/instant-wallet-apps/blob/refs/heads/main/.github/workflows/release.yml",
@@ -776,7 +776,7 @@
      "entries": [
       {
        "log_url": "https://log2025-1.rekor.sigstore.dev",
-       "log_index": "231077146",
+       "log_index": "236214715",
        "found": null
       }
      ],
@@ -784,8 +784,123 @@
       "current": []
      },
      "history": {
-      "total": 2,
+      "total": 7,
       "entries": [
+       {
+        "log": "log2025-1",
+        "log_index": 236214715,
+        "time": 1796598891,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "clawdbotatg/instant-wallet-apps",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/clawdbotatg/instant-wallet-apps",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/clawdbotatg",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:clawdbotatg@257447554/instant-wallet-apps@1437856962:ref:refs/heads/main"
+        }
+       },
+       {
+        "log": "log2025-1",
+        "log_index": 236128751,
+        "time": 1796594413,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "clawdbotatg/instant-wallet-apps",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/clawdbotatg/instant-wallet-apps",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/clawdbotatg",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:clawdbotatg@257447554/instant-wallet-apps@1437856962:ref:refs/heads/main"
+        }
+       },
+       {
+        "log": "log2025-1",
+        "log_index": 236114384,
+        "time": 1796593760,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "clawdbotatg/instant-wallet-apps",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/clawdbotatg/instant-wallet-apps",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/clawdbotatg",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:clawdbotatg@257447554/instant-wallet-apps@1437856962:ref:refs/heads/main"
+        }
+       },
+       {
+        "log": "log2025-1",
+        "log_index": 236068224,
+        "time": 1796591533,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "clawdbotatg/instant-wallet-apps",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/clawdbotatg/instant-wallet-apps",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/clawdbotatg",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:clawdbotatg@257447554/instant-wallet-apps@1437856962:ref:refs/heads/main"
+        }
+       },
+       {
+        "log": "log2025-1",
+        "log_index": 235839264,
+        "time": 1796580265,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "clawdbotatg/instant-wallet-apps",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/clawdbotatg/instant-wallet-apps",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/clawdbotatg",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/clawdbotatg/instant-wallet-apps/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:clawdbotatg@257447554/instant-wallet-apps@1437856962:ref:refs/heads/main"
+        }
+       },
        {
         "log": "log2025-1",
         "log_index": 231077146,
@@ -836,7 +951,7 @@
      }
     }
    },
-   "signed_at": 1796337231
+   "signed_at": 1796598891
   },
   {
    "host": "integrity-error.demo.webcat.tech",
@@ -1064,7 +1179,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 288853,
+        "size": 289054,
         "leaves": [
          [
           239075,
@@ -1136,7 +1251,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 288853,
+        "size": 289054,
         "leaves": [
          [
           161799,
@@ -1197,7 +1312,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 288853,
+        "size": 289054,
         "leaves": [
          [
           204430,
@@ -1338,7 +1453,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8152,
+        "size": 8271,
         "leaves": [
          [
           3732,
@@ -1384,7 +1499,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 88745,
+        "size": 89223,
         "leaves": [
          [
           60281,
@@ -1481,7 +1596,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8152,
+        "size": 8271,
         "leaves": [
          [
           4447,
@@ -1495,7 +1610,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 88745,
+        "size": 89223,
         "leaves": [
          [
           67013,
@@ -1574,6 +1689,10 @@
      "by_hash": {
       "current": [
        {
+        "uuid": "108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6"
+       },
+       {
         "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
        },
@@ -1584,18 +1703,10 @@
        {
         "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
-       },
-       {
-        "uuid": "108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6"
        }
       ],
       "previous": [
        {
-        "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
-       },
-       {
         "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
        },
@@ -1606,6 +1717,10 @@
        {
         "uuid": "108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6"
+       },
+       {
+        "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
        }
       ]
      },
@@ -1908,13 +2023,13 @@
    },
    "manifest": {
     "name": "https://github.com/tinfoilsh/verification-center",
-    "version": "e8583dd6349b8c1f929c9e0ef9a4648b3373520f",
+    "version": "c8be546d6cc34f063b82009c2d1efce033ed3b71",
     "files": 38,
     "wasm": 0,
     "default_csp": "default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self';",
     "extra_csp": 0
    },
-   "valid_until": 1812047938,
+   "valid_until": 1812144416,
    "transparency": {
     "sigstore": {
      "signers": [
@@ -1923,14 +2038,14 @@
        "build_signer": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
        "runner": "github-hosted",
        "repo": "https://github.com/tinfoilsh/verification-center",
-       "sha": "e8583dd6349b8c1f929c9e0ef9a4648b3373520f",
+       "sha": "c8be546d6cc34f063b82009c2d1efce033ed3b71",
        "ref": "refs/heads/main",
        "build_config": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
        "trigger": "push",
-       "run": "https://github.com/tinfoilsh/verification-center/actions/runs/47554721403/attempts/1",
+       "run": "https://github.com/tinfoilsh/verification-center/actions/runs/47703731273/attempts/1",
        "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
        "identity_kind": "uri",
-       "not_before": "2026-12-05T18:38:58.000Z",
+       "not_before": "2026-12-06T21:26:56.000Z",
        "workflow": {
         "repo": "https://github.com/tinfoilsh/verification-center",
         "file": "https://github.com/tinfoilsh/verification-center/blob/refs/heads/main/.github/workflows/vercel.yaml",
@@ -1941,18 +2056,18 @@
      "entries": [
       {
        "log_url": "https://rekor.sigstore.dev",
-       "log_index": "4273744731",
-       "integrated_time": "1796495938",
-       "search_url": "https://search.sigstore.dev/?logIndex=4273744731",
-       "uuid": "108e9186e8c5677a21d473330bd6dde2b316699bd6c8164ebe4e47e0fe4480645892c629838e174e",
+       "log_index": "4284130575",
+       "integrated_time": "1796592416",
+       "search_url": "https://search.sigstore.dev/?logIndex=4284130575",
+       "uuid": "108e9186e8c5677a27948dd14aa39762b37b27df56a2049e10b9e1fc4faefad60fa1ab57362b14cf",
        "found": true
       }
      ],
      "by_hash": {
       "current": [
        {
-        "uuid": "108e9186e8c5677a21d473330bd6dde2b316699bd6c8164ebe4e47e0fe4480645892c629838e174e",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a21d473330bd6dde2b316699bd6c8164ebe4e47e0fe4480645892c629838e174e"
+        "uuid": "108e9186e8c5677a27948dd14aa39762b37b27df56a2049e10b9e1fc4faefad60fa1ab57362b14cf",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a27948dd14aa39762b37b27df56a2049e10b9e1fc4faefad60fa1ab57362b14cf"
        }
       ]
      },
@@ -3917,7 +4032,7 @@
      }
     }
    },
-   "signed_at": 1796495938
+   "signed_at": 1796592416
   },
   {
    "host": "verification-center.tinfoil.sh",
