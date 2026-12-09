@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-08T04:25:26.918Z",
+ "generated_at": "2026-12-09T04:29:49.773Z",
  "block": {
   "chain_id": "webcat-test-02",
-  "height": "407995",
-  "time": "2026-12-08T04:00:23.407428367Z",
-  "app_hash": "826dc45535b68bc5a7ef62142e2a4a251c3210d2123fe58534475dbbab4c52cc",
+  "height": "409412",
+  "time": "2026-12-09T04:00:13.488871562Z",
+  "app_hash": "b1a54c6d836f9722f9862e0892fddbe7b233bf0f85faa8b3c08940cd481e9b46",
   "canonical_root_hash": "02732ef122eb0143cd14348647a687f059e1316b7d817d260ae896637ed48e79",
   "signed_power": "3/3"
  },
  "logs": {
   "https://seasalp.glasklar.is": {
-   "size": 89725,
-   "fetched_at": 1796702824
+   "size": 90220,
+   "fetched_at": 1796789224
   },
   "https://test.sigsum.org/barreleye": {
-   "size": 289111,
-   "fetched_at": 1796702828
+   "size": 289446,
+   "fetched_at": 1796789229
   },
   "https://ginkgo.tlog.mullvad.net": {
-   "size": 8401,
-   "fetched_at": 1796702830
+   "size": 8529,
+   "fetched_at": 1796789231
   }
  },
  "index": [
   {
    "log": "log2025-1",
    "url": "https://log2025-1.rekor.sigstore.dev/api/v2",
-   "entries": 238201344,
-   "newest": 1796702831,
-   "updated": 1796702850
+   "entries": 239973632,
+   "newest": 1796789232,
+   "updated": 1796789247
   },
   {
    "log": "rekor-v1",
    "url": "https://rekor.sigstore.dev",
-   "entries": 4186802305,
-   "newest": 1795990117,
-   "updated": 1796639649
+   "entries": 4224505638,
+   "newest": 1796254738,
+   "updated": 1796725145
   }
  ],
  "sites": [
@@ -59,12 +59,12 @@
    "manifest": {
     "name": "https://dz.nym.re",
     "version": "1.0.0",
-    "files": 28,
+    "files": 29,
     "wasm": 0,
-    "default_csp": "default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://kdsintf.amd.com https://rekor.sigstore.dev https://tuf-repo-cdn.sigstore.dev https://api.github.com; frame-src blob:; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+    "default_csp": "default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://kdsintf.amd.com https://rekor.sigstore.dev https://tuf-repo-cdn.sigstore.dev https://api.github.com; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
     "extra_csp": 0
    },
-   "valid_until": 1812239304,
+   "valid_until": 1812280038,
    "transparency": {
     "sigstore": {
      "signers": [
@@ -73,14 +73,14 @@
        "build_signer": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
        "runner": "github-hosted",
        "repo": "https://github.com/lsd-cat/dangerzone-cvm-demo",
-       "sha": "4ef3b1e0179ebd8002d79bcefcf0cf7f16b4f08b",
+       "sha": "5bd13653848bb8f3db70e4cbc43c345a0d4a1765",
        "ref": "refs/heads/main",
        "build_config": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
        "trigger": "push",
-       "run": "https://github.com/lsd-cat/dangerzone-cvm-demo/actions/runs/47946380226/attempts/1",
+       "run": "https://github.com/lsd-cat/dangerzone-cvm-demo/actions/runs/48045219829/attempts/1",
        "identity": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
        "identity_kind": "uri",
-       "not_before": "2026-12-07T23:48:24.000Z",
+       "not_before": "2026-12-08T11:07:18.000Z",
        "workflow": {
         "repo": "https://github.com/lsd-cat/dangerzone-cvm-demo",
         "file": "https://github.com/lsd-cat/dangerzone-cvm-demo/blob/refs/heads/main/.github/workflows/release.yml",
@@ -91,7 +91,7 @@
      "entries": [
       {
        "log_url": "https://log2025-1.rekor.sigstore.dev",
-       "log_index": "237897233",
+       "log_index": "238772379",
        "found": null
       }
      ],
@@ -99,8 +99,126 @@
       "current": []
      },
      "history": {
-      "total": 6,
+      "total": 16,
       "entries": [
+       {
+        "log": "rekor-v1",
+        "log_index": 4298196193,
+        "time": 1796728042,
+        "kind": "dsse",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/dangerzone-cvm-demo@1487667887:ref:refs/heads/main"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4298196193"
+       },
+       {
+        "log": "log2025-1",
+        "log_index": 238772379,
+        "time": 1796728038,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/dangerzone-cvm-demo@1487667887:ref:refs/heads/main"
+        }
+       },
+       {
+        "log": "rekor-v1",
+        "log_index": 4296377473,
+        "time": 1796718787,
+        "kind": "dsse",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/dangerzone-cvm-demo@1487667887:ref:refs/heads/main"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4296377473"
+       },
+       {
+        "log": "log2025-1",
+        "log_index": 238576534,
+        "time": 1796718782,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/dangerzone-cvm-demo@1487667887:ref:refs/heads/main"
+        }
+       },
+       {
+        "log": "rekor-v1",
+        "log_index": 4289298318,
+        "time": 1796687309,
+        "kind": "dsse",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/dangerzone-cvm-demo@1487667887:ref:refs/heads/main"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4289298318"
+       },
        {
         "log": "log2025-1",
         "log_index": 237897233,
@@ -123,6 +241,30 @@
          "1.3.6.1.4.1.57264.1.22": "public",
          "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/dangerzone-cvm-demo@1487667887:ref:refs/heads/main"
         }
+       },
+       {
+        "log": "rekor-v1",
+        "log_index": 4289263094,
+        "time": 1796686657,
+        "kind": "dsse",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/dangerzone-cvm-demo@1487667887:ref:refs/heads/main"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4289263094"
        },
        {
         "log": "log2025-1",
@@ -148,6 +290,30 @@
         }
        },
        {
+        "log": "rekor-v1",
+        "log_index": 4289256037,
+        "time": 1796686555,
+        "kind": "dsse",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/dangerzone-cvm-demo@1487667887:ref:refs/heads/main"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4289256037"
+       },
+       {
         "log": "log2025-1",
         "log_index": 237883130,
         "time": 1796686551,
@@ -169,6 +335,30 @@
          "1.3.6.1.4.1.57264.1.22": "public",
          "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/dangerzone-cvm-demo@1487667887:ref:refs/heads/main"
         }
+       },
+       {
+        "log": "rekor-v1",
+        "log_index": 4289236872,
+        "time": 1796686170,
+        "kind": "dsse",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/dangerzone-cvm-demo@1487667887:ref:refs/heads/main"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4289236872"
        },
        {
         "log": "log2025-1",
@@ -194,6 +384,30 @@
         }
        },
        {
+        "log": "rekor-v1",
+        "log_index": 4289234134,
+        "time": 1796686011,
+        "kind": "dsse",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/dangerzone-cvm-demo@1487667887:ref:refs/heads/main"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4289234134"
+       },
+       {
         "log": "log2025-1",
         "log_index": 237872412,
         "time": 1796686007,
@@ -215,6 +429,30 @@
          "1.3.6.1.4.1.57264.1.22": "public",
          "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/dangerzone-cvm-demo@1487667887:ref:refs/heads/main"
         }
+       },
+       {
+        "log": "rekor-v1",
+        "log_index": 4289220708,
+        "time": 1796685439,
+        "kind": "dsse",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/dangerzone-cvm-demo",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/dangerzone-cvm-demo/.github/workflows/release.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/dangerzone-cvm-demo@1487667887:ref:refs/heads/main"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4289220708"
        },
        {
         "log": "log2025-1",
@@ -243,7 +481,7 @@
      }
     }
    },
-   "signed_at": 1796687304
+   "signed_at": 1796728038
   },
   {
    "host": "element.demo.webcat.tech",
@@ -954,7 +1192,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8401,
+        "size": 8529,
         "leaves": [
          [
           3552,
@@ -964,7 +1202,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 89725,
+        "size": 90220,
         "leaves": [
          [
           58866,
@@ -1432,7 +1670,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 289111,
+        "size": 289446,
         "leaves": [
          [
           239075,
@@ -1504,7 +1742,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 289111,
+        "size": 289446,
         "leaves": [
          [
           161799,
@@ -1565,7 +1803,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 289111,
+        "size": 289446,
         "leaves": [
          [
           204430,
@@ -1706,7 +1944,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8401,
+        "size": 8529,
         "leaves": [
          [
           3732,
@@ -1752,7 +1990,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 89725,
+        "size": 90220,
         "leaves": [
          [
           60281,
@@ -1849,7 +2087,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8401,
+        "size": 8529,
         "leaves": [
          [
           4447,
@@ -1863,7 +2101,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 89725,
+        "size": 90220,
         "leaves": [
          [
           67013,
@@ -1942,6 +2180,10 @@
      "by_hash": {
       "current": [
        {
+        "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
+       },
+       {
         "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
        },
@@ -1952,18 +2194,10 @@
        {
         "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
-       },
-       {
-        "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
        }
       ],
       "previous": [
        {
-        "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
-       },
-       {
         "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
        },
@@ -1974,6 +2208,10 @@
        {
         "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
+       },
+       {
+        "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
        }
       ]
      },
@@ -2325,8 +2563,152 @@
       ]
      },
      "history": {
-      "total": 83,
+      "total": 89,
       "entries": [
+       {
+        "log": "rekor-v1",
+        "log_index": 4284130575,
+        "time": 1796592416,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "Vercel + WEBCAT",
+         "1.3.6.1.4.1.57264.1.5": "tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/tinfoilsh",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:tinfoilsh/verification-center:ref:refs/heads/main"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4284130575"
+       },
+       {
+        "log": "rekor-v1",
+        "log_index": 4284034167,
+        "time": 1796592050,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/fix/verification-blue",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "Vercel + WEBCAT",
+         "1.3.6.1.4.1.57264.1.5": "tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/fix/verification-blue",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/fix/verification-blue",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/fix/verification-blue",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/tinfoilsh",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/fix/verification-blue",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:tinfoilsh/verification-center:ref:refs/heads/fix/verification-blue"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4284034167"
+       },
+       {
+        "log": "rekor-v1",
+        "log_index": 4273744731,
+        "time": 1796495938,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "Vercel + WEBCAT",
+         "1.3.6.1.4.1.57264.1.5": "tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/tinfoilsh",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:tinfoilsh/verification-center:ref:refs/heads/main"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4273744731"
+       },
+       {
+        "log": "rekor-v1",
+        "log_index": 4273716375,
+        "time": 1796495379,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/chore/tinfoil-icons-2.11.0",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "Vercel + WEBCAT",
+         "1.3.6.1.4.1.57264.1.5": "tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/chore/tinfoil-icons-2.11.0",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/chore/tinfoil-icons-2.11.0",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/chore/tinfoil-icons-2.11.0",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/tinfoilsh",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/chore/tinfoil-icons-2.11.0",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:tinfoilsh/verification-center:ref:refs/heads/chore/tinfoil-icons-2.11.0"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4273716375"
+       },
+       {
+        "log": "rekor-v1",
+        "log_index": 4273293395,
+        "time": 1796481965,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/tags/v0.0.15",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "Vercel + WEBCAT",
+         "1.3.6.1.4.1.57264.1.5": "tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.6": "refs/tags/v0.0.15",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/tags/v0.0.15",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.14": "refs/tags/v0.0.15",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/tinfoilsh",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/tags/v0.0.15",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:tinfoilsh/verification-center:ref:refs/tags/v0.0.15"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4273293395"
+       },
+       {
+        "log": "rekor-v1",
+        "log_index": 4273293363,
+        "time": 1796481963,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "Vercel + WEBCAT",
+         "1.3.6.1.4.1.57264.1.5": "tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/tinfoilsh",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:tinfoilsh/verification-center:ref:refs/heads/main"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4273293363"
+       },
        {
         "log": "rekor-v1",
         "log_index": 3989275691,
@@ -4359,8 +4741,32 @@
       ]
      },
      "history": {
-      "total": 15,
+      "total": 16,
       "entries": [
+       {
+        "log": "rekor-v1",
+        "log_index": 4273293395,
+        "time": 1796481965,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/tags/v0.0.15",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "Vercel + WEBCAT",
+         "1.3.6.1.4.1.57264.1.5": "tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.6": "refs/tags/v0.0.15",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/tags/v0.0.15",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/tinfoilsh/verification-center",
+         "1.3.6.1.4.1.57264.1.14": "refs/tags/v0.0.15",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/tinfoilsh",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/tinfoilsh/verification-center/.github/workflows/vercel.yaml@refs/tags/v0.0.15",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:tinfoilsh/verification-center:ref:refs/tags/v0.0.15"
+        },
+        "search_url": "https://search.sigstore.dev/?logIndex=4273293395"
+       },
        {
         "log": "rekor-v1",
         "log_index": 3174316071,
