@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-09T04:29:49.773Z",
+ "generated_at": "2026-12-10T04:30:14.958Z",
  "block": {
   "chain_id": "webcat-test-02",
-  "height": "409412",
-  "time": "2026-12-09T04:00:13.488871562Z",
-  "app_hash": "b1a54c6d836f9722f9862e0892fddbe7b233bf0f85faa8b3c08940cd481e9b46",
+  "height": "410827",
+  "time": "2026-12-10T04:00:04.421337772Z",
+  "app_hash": "3fb4beabeb69ea5d727ebe0282da3f2d4a7ca80e51c1757126dbb3a6fa3d9e6e",
   "canonical_root_hash": "02732ef122eb0143cd14348647a687f059e1316b7d817d260ae896637ed48e79",
   "signed_power": "3/3"
  },
  "logs": {
   "https://seasalp.glasklar.is": {
-   "size": 90220,
-   "fetched_at": 1796789224
+   "size": 90683,
+   "fetched_at": 1796875624
   },
   "https://test.sigsum.org/barreleye": {
-   "size": 289446,
-   "fetched_at": 1796789229
+   "size": 290547,
+   "fetched_at": 1796875627
   },
   "https://ginkgo.tlog.mullvad.net": {
-   "size": 8529,
-   "fetched_at": 1796789231
+   "size": 8641,
+   "fetched_at": 1796875628
   }
  },
  "index": [
   {
    "log": "log2025-1",
    "url": "https://log2025-1.rekor.sigstore.dev/api/v2",
-   "entries": 239973632,
-   "newest": 1796789232,
-   "updated": 1796789247
+   "entries": 241897216,
+   "newest": 1796875629,
+   "updated": 1796875648
   },
   {
    "log": "rekor-v1",
    "url": "https://rekor.sigstore.dev",
-   "entries": 4224505638,
-   "newest": 1796254738,
-   "updated": 1796725145
+   "entries": 4301999117,
+   "newest": 1796748658,
+   "updated": 1796811190
   }
  ],
  "sites": [
@@ -1192,7 +1192,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8529,
+        "size": 8641,
         "leaves": [
          [
           3552,
@@ -1202,7 +1202,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 90220,
+        "size": 90683,
         "leaves": [
          [
           58866,
@@ -1670,7 +1670,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 289446,
+        "size": 290547,
         "leaves": [
          [
           239075,
@@ -1742,7 +1742,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 289446,
+        "size": 290547,
         "leaves": [
          [
           161799,
@@ -1803,7 +1803,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 289446,
+        "size": 290547,
         "leaves": [
          [
           204430,
@@ -1944,7 +1944,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8529,
+        "size": 8641,
         "leaves": [
          [
           3732,
@@ -1990,7 +1990,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 90220,
+        "size": 90683,
         "leaves": [
          [
           60281,
@@ -2087,7 +2087,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8529,
+        "size": 8641,
         "leaves": [
          [
           4447,
@@ -2101,7 +2101,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 90220,
+        "size": 90683,
         "leaves": [
          [
           67013,
