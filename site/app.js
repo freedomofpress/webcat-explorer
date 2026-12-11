@@ -34,8 +34,8 @@ const statusBadge = (s) => `<b class="badge ${s.error ? "fail" : "ok"}" title="$
 // The extension stops at the first failure, so later steps show as skipped.
 // A step marked independent keeps its own result, because the build gathered that evidence separately.
 const BUNDLE_ERRS = ["FETCH_ERROR", "MALFORMED", "ENROLLMENT_MISSING", "MANIFEST_MISSING", "SIGNATURES_MISSING"];
-const ENROLL_ERRS = /^(POLICY_|SIGNERS_|THRESHOLD_MALFORMED|THRESHOLD_IMPOSSIBLE|MAX_AGE_|LOGS_|TRUSTED_ROOT_|CLAIMS_|TYPE_INVALID)/;
-const MANIFEST_ERRS = /^(FILES_|DEFAULT_|WASM_)/;
+const ENROLL_ERRS = /^(POLICY_|SIGNERS_|THRESHOLD_MALFORMED|THRESHOLD_IMPOSSIBLE|MAX_AGE_|LOGS_|TRUSTED_ROOT_|CLAIMS_|TYPE_INVALID|ENROLLMENT_SCHEMA_)/;
+const MANIFEST_ERRS = /^(FILES_|DEFAULT_|FALLBACK_|PROVENANCE_|WASM_|MANIFEST_SCHEMA_)/;
 function checks(s) {
   const t = s.transparency ?? {}, e = s.error;
   const logOk = t.sigsum ? t.sigsum.every((r) => r.in_log !== false) : t.sigstore ? t.sigstore.entries.every((r) => r.found !== false) : true;
@@ -46,7 +46,7 @@ function checks(s) {
     ["Enrollment format", !ENROLL_ERRS.test(e ?? ""), ""],
     ["Manifest signature", !["VERIFY_FAILED", "THRESHOLD_UNSATISFIED", "SIGNATURES_MISSING"].includes(e), e === "VERIFY_FAILED" ? "did not verify" : ""],
     ["Log proof", !["TIMESTAMP_MISSING", "TIMESTAMP_VERIFY_FAILED"].includes(e) && logOk, logOk ? "" : "entry not found in log", !logOk],
-    ["Fresh", e !== "EXPIRED", e === "EXPIRED" ? `max_age ${Math.round((s.enrollment?.max_age ?? 0) / 86400)} days` : ""],
+    ["Fresh", e !== "EXPIRED" && e !== "NOT_YET_VALID", e === "EXPIRED" ? `max_age ${Math.round((s.enrollment?.max_age ?? 0) / 86400)} days` : ""],
     ["Manifest format", !MANIFEST_ERRS.test(e ?? ""), ""],
   ];
   let failed = false;
@@ -93,7 +93,7 @@ function detail(s) {
   const e = s.enrollment ?? {}, t = s.transparency ?? {};
   let html = `<div class="top">${facts(s)}${checks(s)}</div>`;
   html += sub("Enrollment", dl([
-    ["type", esc(e.type)], ["max_age", e.max_age ? `${Math.round(e.max_age / 86400)} days` : ""],
+    ["type", esc(e.type)], ["schema", e.enrollment_schema ?? `<span class="dim">unversioned (legacy: the chain no longer accepts changes until it re-enrolls as schema 1)</span>`], ["max_age", e.max_age ? `${Math.round(e.max_age / 86400)} days` : ""],
     ["list hash", short(s.enrollment_hash)], ["canonical key", code(s.canonical)],
     ["bundle used", s.bundle_used ? `${esc(s.bundle_used)} <span class="dim">(bundle.json ${esc(s.bundles?.current)}, bundle-prev.json ${esc(s.bundles?.previous)})</span>` : ""],
     ["signers", e.signers?.map((k) => short(k, 12)).join(" ")], ["threshold", e.threshold],

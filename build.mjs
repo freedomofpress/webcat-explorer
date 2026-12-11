@@ -1,11 +1,12 @@
 // This script builds site/data.json.
 // It verifies the WEBCAT enrollment list the same way the extension's updater.ts does,
 // then inspects every enrolled site and collects its transparency records.
-import { readFile, writeFile } from "node:fs/promises";
+import { writeFile } from "node:fs/promises";
 import { importCommit, importValidators, verifyCommit } from "@freedomofpress/cometbft";
 import { verifyWebcatProof } from "@freedomofpress/ics23/dist/webcat.js";
 import { X509Certificate } from "@freedomofpress/sigstore-browser";
 import { SigsumProof } from "@freedomofpress/sigsum/dist/proof.js";
+import { defaults } from "@freedomofpress/webcat/config";
 import {
   b64url, enrollmentHash, extensionValue, extractHostname, extractRawHash, hex,
   sha256, canonicalize, validateManifest, validateSigstoreEnrollment,
@@ -13,11 +14,8 @@ import {
 } from "./verify.mjs";
 import { auditorStatus, sigstoreHistory, sigsumHistory } from "./history.mjs";
 
-// These values match the extension's config.ts defaults.
-const ENDPOINT = "https://webcat.freedom.press/";
-const CHAIN_ID = "webcat-test-02";
-const BUNDLE_PATH = "/.well-known/webcat/bundle.json";
-const BUNDLE_PREV_PATH = "/.well-known/webcat/bundle-prev.json";
+// Endpoint, chain id, validator set and bundle paths come from the extension's own config.
+const { endpoint: ENDPOINT, chainId: CHAIN_ID, bundlePath: BUNDLE_PATH, bundlePrevPath: BUNDLE_PREV_PATH } = defaults;
 const REKOR_V1 = "https://rekor.sigstore.dev";
 
 const fetchJSON = async (url, init) => {
@@ -30,9 +28,8 @@ const summarize = (x) => (x instanceof Error ? x.message : String(x));
 
 // 1. Verify the list. This mirrors EnrollmentUpdater.update in the extension.
 async function verifiedLeaves() {
-  const validatorSet = JSON.parse(await readFile(new URL("./validator_set.json", import.meta.url)));
   const [block, list] = await Promise.all([fetchJSON(ENDPOINT + "block.json"), fetchJSON(ENDPOINT + "list.json")]);
-  const { proto: vset, cryptoIndex } = await importValidators(validatorSet);
+  const { proto: vset, cryptoIndex } = await importValidators(defaults.validatorSet);
   const out = await verifyCommit(importCommit(block), vset, cryptoIndex, CHAIN_ID);
   if (!out.ok) throw new Error("block verification failed: " + JSON.stringify(out, (k, v) => (typeof v === "bigint" ? String(v) : v)));
   if (hex(out.appHash) !== list.proof.app_hash.toLowerCase()) throw new Error("app hash mismatch");

@@ -17,11 +17,16 @@ jobs:
           node-version: 26
           cache: npm
       - run: npm ci
+      # Verify like the current extension release: take the newest @freedomofpress/webcat and
+      # the library versions it declares, so the build and the extension never diverge.
+      - run: |
+          npm install --no-audit --no-fund @freedomofpress/webcat@latest
+          npm install --no-audit --no-fund $(node -p 'Object.entries(require("./node_modules/@freedomofpress/webcat/package.json").dependencies).map(([n, r]) => n + "@" + r).join(" ")')
       - run: npm test
       - run: npm run build
       # Cloudflare Pages deploys from Git, so the fresh data.json has to land on main.
       - run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add site/data.json
+          git add site/data.json package.json package-lock.json
           git diff --cached --quiet || { git commit -m "Refresh data.json" && git push; }
