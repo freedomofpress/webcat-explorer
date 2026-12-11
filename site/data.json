@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-10T04:30:14.958Z",
+ "generated_at": "2026-12-11T04:29:41.900Z",
  "block": {
   "chain_id": "webcat-test-02",
-  "height": "410827",
-  "time": "2026-12-10T04:00:04.421337772Z",
-  "app_hash": "3fb4beabeb69ea5d727ebe0282da3f2d4a7ca80e51c1757126dbb3a6fa3d9e6e",
-  "canonical_root_hash": "02732ef122eb0143cd14348647a687f059e1316b7d817d260ae896637ed48e79",
+  "height": "412243",
+  "time": "2026-12-11T04:00:50.519578379Z",
+  "app_hash": "4c6e5f7554220201cace661a50c5af2433dd31036ac8ae6372e8b5977760bc45",
+  "canonical_root_hash": "ad5287dfed6b80c84c7119ecdf6af2056d7f819dd304f57a553cf6c5a69bb3f8",
   "signed_power": "3/3"
  },
  "logs": {
   "https://seasalp.glasklar.is": {
-   "size": 90683,
-   "fetched_at": 1796875624
+   "size": 91254,
+   "fetched_at": 1796962024
   },
   "https://test.sigsum.org/barreleye": {
-   "size": 290547,
-   "fetched_at": 1796875627
+   "size": 292653,
+   "fetched_at": 1796962029
   },
   "https://ginkgo.tlog.mullvad.net": {
-   "size": 8641,
-   "fetched_at": 1796875628
+   "size": 8833,
+   "fetched_at": 1796962032
   }
  },
  "index": [
   {
    "log": "log2025-1",
    "url": "https://log2025-1.rekor.sigstore.dev/api/v2",
-   "entries": 241897216,
-   "newest": 1796875629,
-   "updated": 1796875648
+   "entries": 243942912,
+   "newest": 1796962033,
+   "updated": 1796962054
   },
   {
    "log": "rekor-v1",
    "url": "https://rekor.sigstore.dev",
-   "entries": 4301999117,
-   "newest": 1796748658,
-   "updated": 1796811190
+   "entries": 4324606896,
+   "newest": 1796870133,
+   "updated": 1796893318
   }
  ],
  "sites": [
@@ -1192,7 +1192,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8641,
+        "size": 8833,
         "leaves": [
          [
           3552,
@@ -1202,7 +1202,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 90683,
+        "size": 91254,
         "leaves": [
          [
           58866,
@@ -1670,7 +1670,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 290547,
+        "size": 292653,
         "leaves": [
          [
           239075,
@@ -1686,12 +1686,103 @@
   {
    "host": "lsd.cat",
    "canonical": "canonical/.cat.lsd",
-   "enrollment_hash": "25f21264a30251c7b4ae926dad993e4c728e3afb7a36e604da47682366f3e6d2",
+   "enrollment_hash": "b43dfadd0cc155e701a64c43200a8c21cb850607edda258a457b2897c670c1a5",
    "bundles": {
     "current": "ok",
     "previous": "ok"
    },
-   "error": "ENROLLMENT_MISMATCH"
+   "bundle_used": "current",
+   "enrollment": {
+    "type": "sigstore",
+    "enrollment_schema": 1,
+    "claims": {
+     "1.3.6.1.4.1.57264.1.8": "https://token.actions.githubusercontent.com",
+     "1.3.6.1.4.1.57264.1.9": "^https://github.com/lsd-cat/lsdv2/.github/workflows/webcat-release.yml@refs/tags/",
+     "1.3.6.1.4.1.57264.1.11": "github-hosted",
+     "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/lsdv2",
+     "1.3.6.1.4.1.57264.1.14": "^refs/tags/"
+    },
+    "max_age": 15638400
+   },
+   "manifest": {
+    "version": "v1.0.0",
+    "files": 77,
+    "wasm": 0,
+    "default_csp": "default-src 'none'; style-src 'self'; img-src 'self'",
+    "extra_csp": 0
+   },
+   "valid_until": 1810334273,
+   "error": "DEFAULT_INDEX_MISSING",
+   "transparency": {
+    "sigstore": {
+     "signers": [
+      {
+       "issuer": "https://token.actions.githubusercontent.com",
+       "build_signer": "https://github.com/lsd-cat/lsdv2/.github/workflows/webcat-release.yml@refs/tags/v1.0.0",
+       "runner": "github-hosted",
+       "repo": "https://github.com/lsd-cat/lsdv2",
+       "sha": "c0d79947da57d9d1110ba67e575cef6463914e3e",
+       "ref": "refs/tags/v1.0.0",
+       "build_config": "https://github.com/lsd-cat/lsdv2/.github/workflows/webcat-release.yml@refs/tags/v1.0.0",
+       "trigger": "push",
+       "run": "https://github.com/lsd-cat/lsdv2/actions/runs/43649070229/attempts/1",
+       "identity": "https://github.com/lsd-cat/lsdv2/.github/workflows/webcat-release.yml@refs/tags/v1.0.0",
+       "identity_kind": "uri",
+       "not_before": "2026-11-14T22:37:53.000Z",
+       "workflow": {
+        "repo": "https://github.com/lsd-cat/lsdv2",
+        "file": "https://github.com/lsd-cat/lsdv2/blob/refs/tags/v1.0.0/.github/workflows/webcat-release.yml",
+        "runs": "https://github.com/lsd-cat/lsdv2/actions/workflows/webcat-release.yml"
+       }
+      }
+     ],
+     "entries": [
+      {
+       "log_url": "https://log2025-1.rekor.sigstore.dev",
+       "log_index": "199175900",
+       "found": null
+      }
+     ],
+     "by_hash": {
+      "current": [],
+      "previous": [
+       {
+        "uuid": "108e9186e8c5677a7ac76ffc65132960c96e6b131b59bcf72b834277c42aa145c825389b83b93bb4",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a7ac76ffc65132960c96e6b131b59bcf72b834277c42aa145c825389b83b93bb4"
+       }
+      ]
+     },
+     "history": {
+      "total": 1,
+      "entries": [
+       {
+        "log": "log2025-1",
+        "log_index": 199175900,
+        "time": 1794695873,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/lsd-cat/lsdv2/.github/workflows/webcat-release.yml@refs/tags/v1.0.0",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "WEBCAT release",
+         "1.3.6.1.4.1.57264.1.5": "lsd-cat/lsdv2",
+         "1.3.6.1.4.1.57264.1.6": "refs/tags/v1.0.0",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/lsdv2/.github/workflows/webcat-release.yml@refs/tags/v1.0.0",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/lsdv2",
+         "1.3.6.1.4.1.57264.1.14": "refs/tags/v1.0.0",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/lsdv2/.github/workflows/webcat-release.yml@refs/tags/v1.0.0",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "private",
+         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat/lsdv2:ref:refs/tags/v1.0.0"
+        }
+       }
+      ]
+     }
+    }
+   },
+   "signed_at": 1794695873
   },
   {
    "host": "manifest-error.demo.webcat.tech",
@@ -1742,7 +1833,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 290547,
+        "size": 292653,
         "leaves": [
          [
           161799,
@@ -1803,7 +1894,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 290547,
+        "size": 292653,
         "leaves": [
          [
           204430,
@@ -1944,7 +2035,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8641,
+        "size": 8833,
         "leaves": [
          [
           3732,
@@ -1990,7 +2081,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 90683,
+        "size": 91254,
         "leaves": [
          [
           60281,
@@ -2087,7 +2178,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 8641,
+        "size": 8833,
         "leaves": [
          [
           4447,
@@ -2101,7 +2192,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 90683,
+        "size": 91254,
         "leaves": [
          [
           67013,
@@ -2180,10 +2271,6 @@
      "by_hash": {
       "current": [
        {
-        "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
-       },
-       {
         "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
        },
@@ -2194,24 +2281,28 @@
        {
         "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
+       },
+       {
+        "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
        }
       ],
       "previous": [
        {
-        "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
-       },
-       {
-        "uuid": "108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6"
-       },
-       {
         "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
        },
        {
         "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
+       },
+       {
+        "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
+       },
+       {
+        "uuid": "108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6"
        }
       ]
      },
