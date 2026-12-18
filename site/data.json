@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-17T04:24:14.964Z",
+ "generated_at": "2026-12-18T04:24:17.113Z",
  "block": {
   "chain_id": "webcat-test-02",
-  "height": "420736",
-  "time": "2026-12-17T04:00:33.073667661Z",
-  "app_hash": "9269521dd478b18d9131322e9445f4798a5097fb8a42e60fe1e6aea4450a029f",
+  "height": "422153",
+  "time": "2026-12-18T04:00:57.384667682Z",
+  "app_hash": "cb82ba860db1653492c1150b9caa8488be3ddba0107cb190caada6290a65e21c",
   "canonical_root_hash": "ad5287dfed6b80c84c7119ecdf6af2056d7f819dd304f57a553cf6c5a69bb3f8",
   "signed_power": "3/3"
  },
  "logs": {
   "https://seasalp.glasklar.is": {
-   "size": 93650,
-   "fetched_at": 1797480423
+   "size": 94000,
+   "fetched_at": 1797566823
   },
   "https://test.sigsum.org/barreleye": {
-   "size": 294504,
-   "fetched_at": 1797480426
+   "size": 294768,
+   "fetched_at": 1797566826
   },
   "https://ginkgo.tlog.mullvad.net": {
-   "size": 9577,
-   "fetched_at": 1797480428
+   "size": 9687,
+   "fetched_at": 1797566828
   }
  },
  "index": [
   {
    "log": "log2025-1",
    "url": "https://log2025-1.rekor.sigstore.dev/api/v2",
-   "entries": 263318016,
-   "newest": 1797480429,
-   "updated": 1797480486
+   "entries": 275006208,
+   "newest": 1797565028,
+   "updated": 1797565120
   },
   {
    "log": "rekor-v1",
    "url": "https://rekor.sigstore.dev",
-   "entries": 4432695251,
-   "newest": 1797389848,
-   "updated": 1797410629
+   "entries": 4446745801,
+   "newest": 1797476236,
+   "updated": 1797495815
   }
  ],
  "sites": [
@@ -806,7 +806,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 9577,
+        "size": 9687,
         "leaves": [
          [
           3552,
@@ -816,7 +816,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 93650,
+        "size": 94000,
         "leaves": [
          [
           58866,
@@ -1284,7 +1284,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 294504,
+        "size": 294768,
         "leaves": [
          [
           239075,
@@ -1492,7 +1492,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 294504,
+        "size": 294768,
         "leaves": [
          [
           161799,
@@ -1553,7 +1553,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 294504,
+        "size": 294768,
         "leaves": [
          [
           204430,
@@ -1694,7 +1694,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 9577,
+        "size": 9687,
         "leaves": [
          [
           3732,
@@ -1740,7 +1740,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 93650,
+        "size": 94000,
         "leaves": [
          [
           60281,
@@ -1837,7 +1837,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 9577,
+        "size": 9687,
         "leaves": [
          [
           4447,
@@ -1851,7 +1851,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 93650,
+        "size": 94000,
         "leaves": [
          [
           67013,
@@ -1930,28 +1930,24 @@
      "by_hash": {
       "current": [
        {
-        "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
-       },
-       {
-        "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
-       },
-       {
         "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
        },
        {
         "uuid": "108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6"
+       },
+       {
+        "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
+       },
+       {
+        "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
        }
       ],
       "previous": [
        {
-        "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
-       },
-       {
         "uuid": "108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6"
        },
@@ -1962,6 +1958,10 @@
        {
         "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
+       },
+       {
+        "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
        }
       ]
      },
