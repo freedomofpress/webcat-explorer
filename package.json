@@ -12,6 +12,6 @@
     "@freedomofpress/ics23": "^0.3.0",
     "@freedomofpress/sigstore-browser": "^0.3.1",
     "@freedomofpress/sigsum": "^0.6.0",
-    "@freedomofpress/webcat": "^3.3.0"
+    "@freedomofpress/webcat": "^3.4.0"
   }
 }
