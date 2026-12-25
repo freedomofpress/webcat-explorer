@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-24T04:25:05.920Z",
+ "generated_at": "2026-12-25T04:25:29.628Z",
  "block": {
   "chain_id": "webcat-test-02",
-  "height": "430652",
-  "time": "2026-12-24T04:00:36.093566178Z",
-  "app_hash": "c41ddd9678c93546b47f6690db86387a5febfb2b6915866149405ed48ae6de72",
+  "height": "432069",
+  "time": "2026-12-25T04:00:07.000813451Z",
+  "app_hash": "92730ad2aa6d922cfa320f0ba5b1e917c85b141b6b13034bda39c45709f82ca9",
   "canonical_root_hash": "2065e1d87f024fe6ae3938d50c1fb721b8cc403c5449a67f04d5edb9fb7b9fac",
   "signed_power": "3/3"
  },
  "logs": {
   "https://seasalp.glasklar.is": {
-   "size": 96743,
-   "fetched_at": 1798085223
+   "size": 97334,
+   "fetched_at": 1798171623
   },
   "https://test.sigsum.org/barreleye": {
-   "size": 295571,
-   "fetched_at": 1798085225
+   "size": 295622,
+   "fetched_at": 1798171626
   },
   "https://ginkgo.tlog.mullvad.net": {
-   "size": 10554,
-   "fetched_at": 1798085227
+   "size": 10778,
+   "fetched_at": 1798171628
   }
  },
  "index": [
   {
    "log": "log2025-1",
    "url": "https://log2025-1.rekor.sigstore.dev/api/v2",
-   "entries": 389604608,
-   "newest": 1798085228,
-   "updated": 1798085263
+   "entries": 395888384,
+   "newest": 1798171628,
+   "updated": 1798171641
   },
   {
    "log": "rekor-v1",
    "url": "https://rekor.sigstore.dev",
-   "entries": 4558286698,
-   "newest": 1797992518,
-   "updated": 1798020034
+   "entries": 4575513656,
+   "newest": 1798081032,
+   "updated": 1798100398
   }
  ],
  "sites": [
@@ -852,7 +852,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 10554,
+        "size": 10778,
         "leaves": [
          [
           3552,
@@ -862,7 +862,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 96743,
+        "size": 97334,
         "leaves": [
          [
           58866,
@@ -1353,7 +1353,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 295571,
+        "size": 295622,
         "leaves": [
          [
           239075,
@@ -1584,7 +1584,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 295571,
+        "size": 295622,
         "leaves": [
          [
           161799,
@@ -1645,7 +1645,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 295571,
+        "size": 295622,
         "leaves": [
          [
           204430,
@@ -1786,7 +1786,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 10554,
+        "size": 10778,
         "leaves": [
          [
           3732,
@@ -1832,7 +1832,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 96743,
+        "size": 97334,
         "leaves": [
          [
           60281,
@@ -1929,7 +1929,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 10554,
+        "size": 10778,
         "leaves": [
          [
           4447,
@@ -1943,7 +1943,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 96743,
+        "size": 97334,
         "leaves": [
          [
           67013,
@@ -2022,6 +2022,10 @@
      "by_hash": {
       "current": [
        {
+        "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
+       },
+       {
         "uuid": "108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6"
        },
@@ -2032,10 +2036,6 @@
        {
         "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
-       },
-       {
-        "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
        }
       ],
       "previous": [
