@@ -1,44 +1,104 @@
 {
- "generated_at": "2026-12-27T04:24:19.508Z",
+ "generated_at": "2026-12-28T04:28:03.964Z",
  "block": {
   "chain_id": "webcat-test-02",
-  "height": "434904",
-  "time": "2026-12-27T04:00:22.985407661Z",
-  "app_hash": "b2e9ef44b022b1a20308f758d17045f5cc809b8059fd248e090a0671759de773",
-  "canonical_root_hash": "2065e1d87f024fe6ae3938d50c1fb721b8cc403c5449a67f04d5edb9fb7b9fac",
+  "height": "436321",
+  "time": "2026-12-28T04:00:03.002119892Z",
+  "app_hash": "f784eaca30dc38020700648b2d4613bb78595168e69b90aaae0d8d31c3590993",
+  "canonical_root_hash": "616b0861d39ccfdefe02297684ee1fe82d0a9aa397af5cc477f040cea4eb0356",
   "signed_power": "3/3"
  },
  "logs": {
   "https://seasalp.glasklar.is": {
-   "size": 98532,
-   "fetched_at": 1798344423
+   "size": 99045,
+   "fetched_at": 1798430824
   },
   "https://test.sigsum.org/barreleye": {
-   "size": 295822,
-   "fetched_at": 1798344426
+   "size": 295877,
+   "fetched_at": 1798430827
   },
   "https://ginkgo.tlog.mullvad.net": {
-   "size": 11232,
-   "fetched_at": 1798344428
+   "size": 11371,
+   "fetched_at": 1798430829
   }
  },
  "index": [
   {
    "log": "log2025-1",
    "url": "https://log2025-1.rekor.sigstore.dev/api/v2",
-   "entries": 409964288,
-   "newest": 1798344428,
-   "updated": 1798344458
+   "entries": 423545600,
+   "newest": 1798430829,
+   "updated": 1798430899
   },
   {
    "log": "rekor-v1",
    "url": "https://rekor.sigstore.dev",
-   "entries": 4593011206,
-   "newest": 1798253888,
-   "updated": 1798272016
+   "entries": 4597314253,
+   "newest": 1798340168,
+   "updated": 1798360455
   }
  ],
  "sites": [
+  {
+   "host": "dev.wallet.naito.one",
+   "canonical": "canonical/.one.naito.wallet.dev",
+   "enrollment_hash": "1442c565c08757b3c1810527c7af3df5df6d71f5a2b77c92e4e39b68116a2dc6",
+   "bundles": {
+    "current": "ok",
+    "previous": "MALFORMED"
+   },
+   "bundle_used": "current",
+   "enrollment": {
+    "type": "sigsum",
+    "enrollment_schema": 1,
+    "policy": "AAIDBg7H4WhDEZsSA3enOROsasvC0D2CQy4sNrhBsJqVhB8l8AwVlmPQm72mEx7hgWhjtq3Kz-gLCyiAALEauo_jgxQV1tAUFUMke3S6s8EHY3LZyJT2GcN21kspqjEswA9hrbIQbbkGXsl_JeCcGIOSFnUabibY7YtB5IWlY9PRSYU2B2voye5-pgkW8N82CMlF13MAguyzd0na0sntM5_qdwxAQQFCAYI",
+    "signers": [
+     "XJ4EiFVF17iHhx3qYg21roESj6S0wYX7APnl9O-FQBg"
+    ],
+    "threshold": 1,
+    "max_age": 15552000,
+    "logs": {
+     "8AwVlmPQm72mEx7hgWhjtq3Kz-gLCyiAALEauo_jgxQ": "https://ginkgo.tlog.mullvad.net",
+     "DsfhaEMRmxIDd6c5E6xqy8LQPYJDLiw2uEGwmpWEHyU": "https://seasalp.glasklar.is"
+    }
+   },
+   "signed_at": 1798417150,
+   "manifest": {
+    "version": "1.3.1.83.1",
+    "files": 265,
+    "wasm": 3,
+    "default_csp": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
+    "extra_csp": 0
+   },
+   "valid_until": 1813969150,
+   "transparency": {
+    "sigsum": [
+     {
+      "signer": "XJ4EiFVF17iHhx3qYg21roESj6S0wYX7APnl9O-FQBg",
+      "signer_key_hash": "bacc67dcbb4156e4ce31a68964f5b512642d6cbb5b67e66761b44641b1cffc1e",
+      "log_key_hash": "44ad38f8226ff9bd27629a41e55df727308d0a1cd8a2c31d3170048ac1dd22a1",
+      "log_url": "https://seasalp.glasklar.is",
+      "leaf_index": 98957,
+      "tree_size": 98958,
+      "cosignatures": 12,
+      "leaf_url": "https://seasalp.glasklar.is/get-leaves/98957/98958",
+      "in_log": true,
+      "history": [
+       {
+        "log_url": "https://seasalp.glasklar.is",
+        "size": 99045,
+        "leaves": [
+         [
+          98957,
+          "c359c4644478e9d80266b701e106ba1cbd4fb0dc5412c48abc364c7f9482198c"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
   {
    "host": "dz.nym.re",
    "canonical": "canonical/.re.nym.dz",
@@ -852,7 +912,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11232,
+        "size": 11371,
         "leaves": [
          [
           3552,
@@ -862,7 +922,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 98532,
+        "size": 99045,
         "leaves": [
          [
           58866,
@@ -1130,68 +1190,65 @@
   {
    "host": "integrity-error.demo.webcat.tech",
    "canonical": "canonical/.tech.webcat.demo.integrity-error",
-   "enrollment_hash": "6909132ad0fe3779eb59b61af318ae60c06cd78cdff39c31d1d0db61043a24af",
+   "enrollment_hash": "f6ba67d35cbdb1d6320047f1aa14b71c0ba1313014c2cb98d81c4411eeac63ca",
    "bundles": {
     "current": "ok",
-    "previous": "MALFORMED"
+    "previous": "ok"
    },
    "bundle_used": "current",
    "enrollment": {
     "type": "sigstore",
+    "enrollment_schema": 1,
     "claims": {
-     "1.3.6.1.4.1.57264.1.8": "https://token.actions.githubusercontent.com",
-     "1.3.6.1.4.1.57264.1.1": "https://token.actions.githubusercontent.com",
-     "1.3.6.1.4.1.57264.1.9": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
      "1.3.6.1.4.1.57264.1.11": "github-hosted",
      "1.3.6.1.4.1.57264.1.12": "https://github.com/freedomofpress/webcat-demo-integrity-error",
-     "1.3.6.1.4.1.57264.1.14": "refs/heads/main"
+     "1.3.6.1.4.1.57264.1.14": "^refs/tags/",
+     "2.5.29.17": "^https://github.com/freedomofpress/webcat-demo-integrity-error/.github/workflows/release.yml@refs/tags/",
+     "1.3.6.1.4.1.57264.1.8": "https://token.actions.githubusercontent.com"
     },
     "max_age": 15552000
    },
    "manifest": {
-    "name": "https://github.com/freedomofpress/webcat-demo-manifest-error",
-    "version": "0.1",
-    "files": 19,
+    "version": "v0.1.0",
+    "files": 30,
     "wasm": 1,
     "default_csp": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self'; font-src 'self'; worker-src 'self'; connect-src 'self';",
     "extra_csp": 0
    },
-   "valid_until": 1802153803,
+   "valid_until": 1813944804,
    "transparency": {
     "sigstore": {
      "signers": [
       {
        "issuer": "https://token.actions.githubusercontent.com",
-       "build_signer": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
+       "build_signer": "https://github.com/freedomofpress/webcat-demo-integrity-error/.github/workflows/release.yml@refs/tags/v0.1.0",
        "runner": "github-hosted",
        "repo": "https://github.com/freedomofpress/webcat-demo-integrity-error",
-       "sha": "4581c8f2c7e113eb0c1511d227e6090594c7d0c4",
-       "ref": "refs/heads/main",
-       "build_config": "https://github.com/freedomofpress/webcat-demo-integrity-error/.github/workflows/generate-sign-sigstore-manifest.yaml@refs/heads/main",
-       "trigger": "workflow_dispatch",
-       "run": "https://github.com/freedomofpress/webcat-demo-integrity-error/actions/runs/31673218604/attempts/1",
-       "identity": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
+       "sha": "626d14588d8bcc021c402ba22f208f57745f403a",
+       "ref": "refs/tags/v0.1.0",
+       "build_config": "https://github.com/freedomofpress/webcat-demo-integrity-error/.github/workflows/release.yml@refs/tags/v0.1.0",
+       "trigger": "push",
+       "run": "https://github.com/freedomofpress/webcat-demo-integrity-error/actions/runs/52145728285/attempts/1",
+       "identity": "https://github.com/freedomofpress/webcat-demo-integrity-error/.github/workflows/release.yml@refs/tags/v0.1.0",
        "identity_kind": "uri",
-       "not_before": "2026-08-13T06:16:43.000Z",
+       "not_before": "2026-12-27T17:33:24.000Z",
        "workflow": {
-        "repo": "https://github.com/freedomofpress/webcat-cli",
-        "file": "https://github.com/freedomofpress/webcat-cli/blob/refs/heads/main/.github/workflows/webcat-generate-and-commit-manifest.yml",
-        "runs": "https://github.com/freedomofpress/webcat-cli/actions/workflows/webcat-generate-and-commit-manifest.yml"
+        "repo": "https://github.com/freedomofpress/webcat-demo-integrity-error",
+        "file": "https://github.com/freedomofpress/webcat-demo-integrity-error/blob/refs/tags/v0.1.0/.github/workflows/release.yml",
+        "runs": "https://github.com/freedomofpress/webcat-demo-integrity-error/actions/workflows/release.yml"
        }
       }
      ],
      "entries": [
       {
-       "log_url": "https://rekor.sigstore.dev",
-       "log_index": "2447661864",
-       "integrated_time": "1786601804",
-       "search_url": "https://search.sigstore.dev/?logIndex=2447661864",
-       "uuid": "108e9186e8c5677a4dce42e7153271677037cd3cfe1a635a5bed7f40736ab26fa7e796f40d7d07a1",
-       "found": true
+       "log_url": "https://log2025-1.rekor.sigstore.dev",
+       "log_index": "414871767",
+       "found": null
       }
      ],
      "by_hash": {
-      "current": [
+      "current": [],
+      "previous": [
        {
         "uuid": "108e9186e8c5677a4dce42e7153271677037cd3cfe1a635a5bed7f40736ab26fa7e796f40d7d07a1",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a4dce42e7153271677037cd3cfe1a635a5bed7f40736ab26fa7e796f40d7d07a1"
@@ -1203,168 +1260,47 @@
       ]
      },
      "history": {
-      "total": 4,
+      "total": 1,
       "entries": [
        {
-        "log": "rekor-v1",
-        "log_index": 2447661864,
-        "time": 1786601804,
+        "log": "log2025-1",
+        "log_index": 414871767,
+        "time": 1798392804,
         "kind": "hashedrekord",
         "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
+        "identity": "https://github.com/freedomofpress/webcat-demo-integrity-error/.github/workflows/release.yml@refs/tags/v0.1.0",
         "ext": {
-         "1.3.6.1.4.1.57264.1.2": "workflow_dispatch",
-         "1.3.6.1.4.1.57264.1.4": "Update WEBCAT Manifest",
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "WEBCAT release",
          "1.3.6.1.4.1.57264.1.5": "freedomofpress/webcat-demo-integrity-error",
-         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.6": "refs/tags/v0.1.0",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/freedomofpress/webcat-demo-integrity-error/.github/workflows/release.yml@refs/tags/v0.1.0",
          "1.3.6.1.4.1.57264.1.11": "github-hosted",
          "1.3.6.1.4.1.57264.1.12": "https://github.com/freedomofpress/webcat-demo-integrity-error",
-         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.14": "refs/tags/v0.1.0",
          "1.3.6.1.4.1.57264.1.16": "https://github.com/freedomofpress",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/freedomofpress/webcat-demo-integrity-error/.github/workflows/generate-sign-sigstore-manifest.yaml@refs/heads/main",
-         "1.3.6.1.4.1.57264.1.20": "workflow_dispatch",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/freedomofpress/webcat-demo-integrity-error/.github/workflows/release.yml@refs/tags/v0.1.0",
+         "1.3.6.1.4.1.57264.1.20": "push",
          "1.3.6.1.4.1.57264.1.22": "public",
-         "1.3.6.1.4.1.57264.1.24": "repo:freedomofpress/webcat-demo-integrity-error:ref:refs/heads/main"
-        },
-        "search_url": "https://search.sigstore.dev/?logIndex=2447661864"
-       },
-       {
-        "log": "rekor-v1",
-        "log_index": 2438282928,
-        "time": 1786551129,
-        "kind": "hashedrekord",
-        "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
-        "ext": {
-         "1.3.6.1.4.1.57264.1.2": "workflow_dispatch",
-         "1.3.6.1.4.1.57264.1.4": "Update WEBCAT Manifest",
-         "1.3.6.1.4.1.57264.1.5": "freedomofpress/webcat-demo-integrity-error",
-         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
-         "1.3.6.1.4.1.57264.1.11": "github-hosted",
-         "1.3.6.1.4.1.57264.1.12": "https://github.com/freedomofpress/webcat-demo-integrity-error",
-         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
-         "1.3.6.1.4.1.57264.1.16": "https://github.com/freedomofpress",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/freedomofpress/webcat-demo-integrity-error/.github/workflows/generate-sign-sigstore-manifest.yaml@refs/heads/main",
-         "1.3.6.1.4.1.57264.1.20": "workflow_dispatch",
-         "1.3.6.1.4.1.57264.1.22": "public",
-         "1.3.6.1.4.1.57264.1.24": "repo:freedomofpress/webcat-demo-integrity-error:ref:refs/heads/main"
-        },
-        "search_url": "https://search.sigstore.dev/?logIndex=2438282928"
-       },
-       {
-        "log": "rekor-v1",
-        "log_index": 997338808,
-        "time": 1772120080,
-        "kind": "hashedrekord",
-        "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
-        "ext": {
-         "1.3.6.1.4.1.57264.1.2": "workflow_dispatch",
-         "1.3.6.1.4.1.57264.1.4": "Update WEBCAT Manifest",
-         "1.3.6.1.4.1.57264.1.5": "freedomofpress/webcat-demo-integrity-error",
-         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
-         "1.3.6.1.4.1.57264.1.11": "github-hosted",
-         "1.3.6.1.4.1.57264.1.12": "https://github.com/freedomofpress/webcat-demo-integrity-error",
-         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
-         "1.3.6.1.4.1.57264.1.16": "https://github.com/freedomofpress",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/freedomofpress/webcat-demo-integrity-error/.github/workflows/generate-sign-sigstore-manifest.yaml@refs/heads/main",
-         "1.3.6.1.4.1.57264.1.20": "workflow_dispatch",
-         "1.3.6.1.4.1.57264.1.22": "public"
-        },
-        "search_url": "https://search.sigstore.dev/?logIndex=997338808"
-       },
-       {
-        "log": "rekor-v1",
-        "log_index": 984195066,
-        "time": 1771894696,
-        "kind": "hashedrekord",
-        "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
-        "ext": {
-         "1.3.6.1.4.1.57264.1.2": "workflow_dispatch",
-         "1.3.6.1.4.1.57264.1.4": "Update WEBCAT Manifest",
-         "1.3.6.1.4.1.57264.1.5": "freedomofpress/webcat-demo-integrity-error",
-         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
-         "1.3.6.1.4.1.57264.1.11": "github-hosted",
-         "1.3.6.1.4.1.57264.1.12": "https://github.com/freedomofpress/webcat-demo-integrity-error",
-         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
-         "1.3.6.1.4.1.57264.1.16": "https://github.com/freedomofpress",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/freedomofpress/webcat-demo-integrity-error/.github/workflows/generate-sign-sigstore-manifest.yaml@refs/heads/main",
-         "1.3.6.1.4.1.57264.1.20": "workflow_dispatch",
-         "1.3.6.1.4.1.57264.1.22": "public"
-        },
-        "search_url": "https://search.sigstore.dev/?logIndex=984195066"
+         "1.3.6.1.4.1.57264.1.24": "repo:freedomofpress/webcat-demo-integrity-error:ref:refs/tags/v0.1.0"
+        }
        }
       ]
      }
     }
    },
-   "signed_at": 1786601803
+   "signed_at": 1798392804
   },
   {
    "host": "librelinker.us",
    "canonical": "canonical/.us.librelinker",
    "enrollment_hash": "6ff2d49cba0c3f265ff0fe12f902d67c82be635bdbd42f613ff0ce6dedbbe8a6",
    "bundles": {
-    "current": "ok",
-    "previous": "FETCH_ERROR 404"
+    "current": "FETCH_ERROR 502",
+    "previous": "FETCH_ERROR 502"
    },
-   "bundle_used": "current",
-   "enrollment": {
-    "type": "sigsum",
-    "policy": "AAECBEZEryq9QPSJWgA7yjUPnVkSqzAaScd_E-W22QXCCl_mHCX4pExjVFfi45HR77yn1MKVGgrvBiJaiB5GuYlirGwoySpaOgVNMXyG_C7ranqyBU1iFxANC-Z97Vt0MjxYBkBBAYE",
-    "signers": [
-     "pcGd5NjF4mFX6LOXsl4Q-2ZJ5owvFC1C5eR-ar9hdk0",
-     "1K5aXf2rSjfDGkUuU26Y2ptxdtxC78D7TdCYwpsTeeA"
-    ],
-    "threshold": 1,
-    "max_age": 15552000,
-    "cas_url": "https://cas.demoelement.com",
-    "logs": {
-     "RkSvKr1A9IlaADvKNQ-dWRKrMBpJx38T5bbZBcIKX-Y": "https://test.sigsum.org/barreleye"
-    }
-   },
-   "signed_at": 1792118264,
-   "manifest": {
-    "name": "https://codeberg.org/LTC-GT/LibreLinker",
-    "version": "v1.0.0",
-    "files": 55,
-    "wasm": 0,
-    "default_csp": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; worker-src 'none'; img-src 'self' data: https://queue.simpleanalyticscdn.com; connect-src 'self' https://api.emailjs.com https://queue.simpleanalyticscdn.com; font-src 'self'; manifest-src 'self'; form-action 'self'; frame-ancestors 'self'; base-uri 'self'",
-    "extra_csp": 0
-   },
-   "valid_until": 1807670264,
-   "transparency": {
-    "sigsum": [
-     {
-      "signer": "pcGd5NjF4mFX6LOXsl4Q-2ZJ5owvFC1C5eR-ar9hdk0",
-      "signer_key_hash": "5d6da554ea3115a3277a1b8b9375ff6afdc5438ca939e04d1d709a398db4bfd9",
-      "log_key_hash": "4e89cc51651f0d95f3c6127c15e1a42e3ddf7046c5b17b752689c402e773bb4d",
-      "log_url": "https://test.sigsum.org/barreleye",
-      "leaf_index": 239075,
-      "tree_size": 239076,
-      "cosignatures": 13,
-      "leaf_url": "https://test.sigsum.org/barreleye/get-leaves/239075/239076",
-      "in_log": true,
-      "history": [
-       {
-        "log_url": "https://test.sigsum.org/barreleye",
-        "size": 295822,
-        "leaves": [
-         [
-          239075,
-          "a5c4a9d2b59e9680835c4527c7b722b530a674cf6c62efca0c21599070171f18"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
-   }
+   "error": "FETCH_ERROR",
+   "detail": "502"
   },
   {
    "host": "lsd.cat",
@@ -1584,7 +1520,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 295822,
+        "size": 295877,
         "leaves": [
          [
           161799,
@@ -1645,7 +1581,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 295822,
+        "size": 295877,
         "leaves": [
          [
           204430,
@@ -1786,7 +1722,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11232,
+        "size": 11371,
         "leaves": [
          [
           3732,
@@ -1832,7 +1768,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 98532,
+        "size": 99045,
         "leaves": [
          [
           60281,
@@ -1929,7 +1865,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11232,
+        "size": 11371,
         "leaves": [
          [
           4447,
@@ -1943,7 +1879,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 98532,
+        "size": 99045,
         "leaves": [
          [
           67013,
@@ -1959,7 +1895,7 @@
   {
    "host": "test.demo.webcat.tech",
    "canonical": "canonical/.tech.webcat.demo.test",
-   "enrollment_hash": "8904d6d804470443a14eaa24edcf78041a7606e2b194d0105c4e2c2d5cf53821",
+   "enrollment_hash": "cbe13c1e0d5ed1d04910ccc340a467b02308199f89407e1c8943851c555ab50a",
    "bundles": {
     "current": "ok",
     "previous": "ok"
@@ -1967,77 +1903,56 @@
    "bundle_used": "current",
    "enrollment": {
     "type": "sigstore",
+    "enrollment_schema": 1,
     "claims": {
-     "1.3.6.1.4.1.57264.1.8": "https://token.actions.githubusercontent.com",
-     "1.3.6.1.4.1.57264.1.1": "https://token.actions.githubusercontent.com",
-     "1.3.6.1.4.1.57264.1.9": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
      "1.3.6.1.4.1.57264.1.11": "github-hosted",
      "1.3.6.1.4.1.57264.1.12": "https://github.com/freedomofpress/webcat-demo-test",
-     "1.3.6.1.4.1.57264.1.14": "refs/heads/main"
+     "1.3.6.1.4.1.57264.1.14": "^refs/tags/",
+     "2.5.29.17": "^https://github.com/freedomofpress/webcat-demo-test/.github/workflows/release.yml@refs/tags/",
+     "1.3.6.1.4.1.57264.1.8": "https://token.actions.githubusercontent.com"
     },
     "max_age": 15552000
    },
    "manifest": {
-    "name": "https://github.com/freedomofpress/webcat-demo-test",
-    "version": "0.1",
-    "files": 18,
+    "version": "v0.1.1",
+    "files": 20,
     "wasm": 3,
     "default_csp": "object-src 'none'; default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; frame-src 'none'; worker-src 'self';",
     "extra_csp": 0
    },
-   "valid_until": 1802102884,
+   "valid_until": 1813945048,
    "transparency": {
     "sigstore": {
      "signers": [
       {
        "issuer": "https://token.actions.githubusercontent.com",
-       "build_signer": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
+       "build_signer": "https://github.com/freedomofpress/webcat-demo-test/.github/workflows/release.yml@refs/tags/v0.1.1",
        "runner": "github-hosted",
        "repo": "https://github.com/freedomofpress/webcat-demo-test",
-       "sha": "e1e4fdd54fa8416f5a69fa438ec6278871ca8d5d",
-       "ref": "refs/heads/main",
-       "build_config": "https://github.com/freedomofpress/webcat-demo-test/.github/workflows/generate-sign-sigstore-manifest.yaml@refs/heads/main",
-       "trigger": "workflow_dispatch",
-       "run": "https://github.com/freedomofpress/webcat-demo-test/actions/runs/31616006126/attempts/1",
-       "identity": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
+       "sha": "04f27edcc7f4f3abb2dcc177094824f9f67cec93",
+       "ref": "refs/tags/v0.1.1",
+       "build_config": "https://github.com/freedomofpress/webcat-demo-test/.github/workflows/release.yml@refs/tags/v0.1.1",
+       "trigger": "push",
+       "run": "https://github.com/freedomofpress/webcat-demo-test/actions/runs/52146230745/attempts/1",
+       "identity": "https://github.com/freedomofpress/webcat-demo-test/.github/workflows/release.yml@refs/tags/v0.1.1",
        "identity_kind": "uri",
-       "not_before": "2026-08-12T16:08:04.000Z",
+       "not_before": "2026-12-27T17:37:28.000Z",
        "workflow": {
-        "repo": "https://github.com/freedomofpress/webcat-cli",
-        "file": "https://github.com/freedomofpress/webcat-cli/blob/refs/heads/main/.github/workflows/webcat-generate-and-commit-manifest.yml",
-        "runs": "https://github.com/freedomofpress/webcat-cli/actions/workflows/webcat-generate-and-commit-manifest.yml"
+        "repo": "https://github.com/freedomofpress/webcat-demo-test",
+        "file": "https://github.com/freedomofpress/webcat-demo-test/blob/refs/tags/v0.1.1/.github/workflows/release.yml",
+        "runs": "https://github.com/freedomofpress/webcat-demo-test/actions/workflows/release.yml"
        }
       }
      ],
      "entries": [
       {
-       "log_url": "https://rekor.sigstore.dev",
-       "log_index": "2438260850",
-       "integrated_time": "1786550884",
-       "search_url": "https://search.sigstore.dev/?logIndex=2438260850",
-       "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
-       "found": true
+       "log_url": "https://log2025-1.rekor.sigstore.dev",
+       "log_index": "414912950",
+       "found": null
       }
      ],
      "by_hash": {
-      "current": [
-       {
-        "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
-       },
-       {
-        "uuid": "108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6"
-       },
-       {
-        "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
-       },
-       {
-        "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
-       }
-      ],
+      "current": [],
       "previous": [
        {
         "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
@@ -2058,157 +1973,126 @@
       ]
      },
      "history": {
-      "total": 3,
+      "total": 1,
       "entries": [
        {
-        "log": "rekor-v1",
-        "log_index": 2438260850,
-        "time": 1786550884,
+        "log": "log2025-1",
+        "log_index": 414912950,
+        "time": 1798393048,
         "kind": "hashedrekord",
         "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
+        "identity": "https://github.com/freedomofpress/webcat-demo-test/.github/workflows/release.yml@refs/tags/v0.1.1",
         "ext": {
-         "1.3.6.1.4.1.57264.1.2": "workflow_dispatch",
-         "1.3.6.1.4.1.57264.1.4": "Update WEBCAT Manifest",
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "WEBCAT release",
          "1.3.6.1.4.1.57264.1.5": "freedomofpress/webcat-demo-test",
-         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
+         "1.3.6.1.4.1.57264.1.6": "refs/tags/v0.1.1",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/freedomofpress/webcat-demo-test/.github/workflows/release.yml@refs/tags/v0.1.1",
          "1.3.6.1.4.1.57264.1.11": "github-hosted",
          "1.3.6.1.4.1.57264.1.12": "https://github.com/freedomofpress/webcat-demo-test",
-         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
+         "1.3.6.1.4.1.57264.1.14": "refs/tags/v0.1.1",
          "1.3.6.1.4.1.57264.1.16": "https://github.com/freedomofpress",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/freedomofpress/webcat-demo-test/.github/workflows/generate-sign-sigstore-manifest.yaml@refs/heads/main",
-         "1.3.6.1.4.1.57264.1.20": "workflow_dispatch",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/freedomofpress/webcat-demo-test/.github/workflows/release.yml@refs/tags/v0.1.1",
+         "1.3.6.1.4.1.57264.1.20": "push",
          "1.3.6.1.4.1.57264.1.22": "public",
-         "1.3.6.1.4.1.57264.1.24": "repo:freedomofpress/webcat-demo-test:ref:refs/heads/main"
-        },
-        "search_url": "https://search.sigstore.dev/?logIndex=2438260850"
-       },
-       {
-        "log": "rekor-v1",
-        "log_index": 955005874,
-        "time": 1771253788,
-        "kind": "hashedrekord",
-        "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
-        "ext": {
-         "1.3.6.1.4.1.57264.1.2": "workflow_dispatch",
-         "1.3.6.1.4.1.57264.1.4": "Update WEBCAT Manifest",
-         "1.3.6.1.4.1.57264.1.5": "freedomofpress/webcat-demo-test",
-         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
-         "1.3.6.1.4.1.57264.1.11": "github-hosted",
-         "1.3.6.1.4.1.57264.1.12": "https://github.com/freedomofpress/webcat-demo-test",
-         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
-         "1.3.6.1.4.1.57264.1.16": "https://github.com/freedomofpress",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/freedomofpress/webcat-demo-test/.github/workflows/generate-sign-sigstore-manifest.yaml@refs/heads/main",
-         "1.3.6.1.4.1.57264.1.20": "workflow_dispatch",
-         "1.3.6.1.4.1.57264.1.22": "public"
-        },
-        "search_url": "https://search.sigstore.dev/?logIndex=955005874"
-       },
-       {
-        "log": "rekor-v1",
-        "log_index": 954347513,
-        "time": 1771213605,
-        "kind": "hashedrekord",
-        "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
-        "ext": {
-         "1.3.6.1.4.1.57264.1.2": "workflow_dispatch",
-         "1.3.6.1.4.1.57264.1.4": "Update WEBCAT Manifest",
-         "1.3.6.1.4.1.57264.1.5": "freedomofpress/webcat-demo-test",
-         "1.3.6.1.4.1.57264.1.6": "refs/heads/main",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/freedomofpress/webcat-cli/.github/workflows/webcat-generate-and-commit-manifest.yml@refs/heads/main",
-         "1.3.6.1.4.1.57264.1.11": "github-hosted",
-         "1.3.6.1.4.1.57264.1.12": "https://github.com/freedomofpress/webcat-demo-test",
-         "1.3.6.1.4.1.57264.1.14": "refs/heads/main",
-         "1.3.6.1.4.1.57264.1.16": "https://github.com/freedomofpress",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/freedomofpress/webcat-demo-test/.github/workflows/generate-sign-sigstore-manifest.yaml@refs/heads/main",
-         "1.3.6.1.4.1.57264.1.20": "workflow_dispatch",
-         "1.3.6.1.4.1.57264.1.22": "public"
-        },
-        "search_url": "https://search.sigstore.dev/?logIndex=954347513"
+         "1.3.6.1.4.1.57264.1.24": "repo:freedomofpress/webcat-demo-test:ref:refs/tags/v0.1.1"
+        }
        }
       ]
      }
     }
    },
-   "signed_at": 1786550884
+   "signed_at": 1798393048
   },
   {
    "host": "upload.osservatorionessuno.org",
    "canonical": "canonical/.org.osservatorionessuno.upload",
-   "enrollment_hash": "b82cb5694148e4f05cc98a66bd00adc0baaba21dd4f96867e4d6f6e707ac7dae",
+   "enrollment_hash": "005391664b61c2356799b42cd84d27b7ba314273663900b7273cadf989b8121a",
    "bundles": {
     "current": "ok",
-    "previous": "FETCH_ERROR 404"
+    "previous": "ok"
    },
    "bundle_used": "current",
    "enrollment": {
     "type": "sigstore",
+    "enrollment_schema": 1,
     "claims": {
-     "1.3.6.1.4.1.57264.1.8": "https://token.actions.githubusercontent.com",
-     "1.3.6.1.4.1.57264.1.9": "^https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/",
      "1.3.6.1.4.1.57264.1.11": "github-hosted",
      "1.3.6.1.4.1.57264.1.12": "https://github.com/osservatorionessuno/uploader",
-     "1.3.6.1.4.1.57264.1.14": "^refs/tags/"
+     "1.3.6.1.4.1.57264.1.14": "^refs/tags/",
+     "2.5.29.17": "^https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/",
+     "1.3.6.1.4.1.57264.1.8": "https://token.actions.githubusercontent.com"
     },
     "max_age": 15552000
    },
    "manifest": {
-    "name": "https://github.com/osservatorionessuno/uploader",
-    "version": "v0.4",
-    "files": 8,
+    "version": "v0.5",
+    "files": 9,
     "wasm": 0,
     "default_csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
     "extra_csp": 0
    },
-   "valid_until": 1806149462,
+   "valid_until": 1813951234,
    "transparency": {
     "sigstore": {
      "signers": [
       {
        "issuer": "https://token.actions.githubusercontent.com",
-       "build_signer": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.4",
+       "build_signer": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.5",
        "runner": "github-hosted",
        "repo": "https://github.com/osservatorionessuno/uploader",
-       "sha": "65af1bc27c028504eae53971cad6a625f01e091a",
-       "ref": "refs/tags/v0.4",
-       "build_config": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.4",
+       "sha": "efb447e0d6391e8ba4974a25fd003076dcb71bf9",
+       "ref": "refs/tags/v0.5",
+       "build_config": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.5",
        "trigger": "push",
-       "run": "https://github.com/osservatorionessuno/uploader/actions/runs/36420162995/attempts/1",
-       "identity": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.4",
+       "run": "https://github.com/osservatorionessuno/uploader/actions/runs/52158814568/attempts/1",
+       "identity": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.5",
        "identity_kind": "uri",
-       "not_before": "2026-09-28T12:11:02.000Z",
+       "not_before": "2026-12-27T19:20:34.000Z",
        "workflow": {
         "repo": "https://github.com/osservatorionessuno/uploader",
-        "file": "https://github.com/osservatorionessuno/uploader/blob/refs/tags/v0.4/.github/workflows/webcat.yml",
+        "file": "https://github.com/osservatorionessuno/uploader/blob/refs/tags/v0.5/.github/workflows/webcat.yml",
         "runs": "https://github.com/osservatorionessuno/uploader/actions/workflows/webcat.yml"
        }
       }
      ],
      "entries": [
       {
-       "log_url": "https://rekor.sigstore.dev",
-       "log_index": "2982234914",
-       "integrated_time": "1790597463",
-       "search_url": "https://search.sigstore.dev/?logIndex=2982234914",
-       "uuid": "108e9186e8c5677ae0b4c8f1dd564853244c748b2ea8ccd1420a7866544a1e743c5754709da2243f",
-       "found": true
+       "log_url": "https://log2025-1.rekor.sigstore.dev",
+       "log_index": "416177772",
+       "found": null
       }
      ],
      "by_hash": {
-      "current": [
-       {
-        "uuid": "108e9186e8c5677ae0b4c8f1dd564853244c748b2ea8ccd1420a7866544a1e743c5754709da2243f",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae0b4c8f1dd564853244c748b2ea8ccd1420a7866544a1e743c5754709da2243f"
-       }
-      ]
+      "current": [],
+      "previous": []
      },
      "history": {
-      "total": 5,
+      "total": 6,
       "entries": [
+       {
+        "log": "log2025-1",
+        "log_index": 416177772,
+        "time": 1798399234,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.5",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "Build and sign for WEBCAT",
+         "1.3.6.1.4.1.57264.1.5": "osservatorionessuno/uploader",
+         "1.3.6.1.4.1.57264.1.6": "refs/tags/v0.5",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.5",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/osservatorionessuno/uploader",
+         "1.3.6.1.4.1.57264.1.14": "refs/tags/v0.5",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/osservatorionessuno",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.5",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:osservatorionessuno@139704480/uploader@1391015579:ref:refs/tags/v0.5"
+        }
+       },
        {
         "log": "rekor-v1",
         "log_index": 2982234914,
@@ -2333,7 +2217,7 @@
      }
     }
    },
-   "signed_at": 1790597462
+   "signed_at": 1798399234
   },
   {
    "host": "verification-center.tinfoil.sh",
