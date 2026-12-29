@@ -1,44 +1,158 @@
 {
- "generated_at": "2026-12-28T04:28:03.964Z",
+ "generated_at": "2026-12-29T04:34:25.571Z",
  "block": {
   "chain_id": "webcat-test-02",
-  "height": "436321",
-  "time": "2026-12-28T04:00:03.002119892Z",
-  "app_hash": "f784eaca30dc38020700648b2d4613bb78595168e69b90aaae0d8d31c3590993",
-  "canonical_root_hash": "616b0861d39ccfdefe02297684ee1fe82d0a9aa397af5cc477f040cea4eb0356",
+  "height": "437739",
+  "time": "2026-12-29T04:00:39.749639659Z",
+  "app_hash": "301c9326d406ffa9cf0f689d2b26ba0270e0e912f7b3d3f4ff2291cc7f7f75ad",
+  "canonical_root_hash": "44e2c9def03c9e474edfababaaaaddde57784de73fe9ed3140b377d925f1da7a",
   "signed_power": "3/3"
  },
  "logs": {
   "https://seasalp.glasklar.is": {
-   "size": 99045,
-   "fetched_at": 1798430824
+   "size": 99602,
+   "fetched_at": 1798517223
   },
   "https://test.sigsum.org/barreleye": {
-   "size": 295877,
-   "fetched_at": 1798430827
+   "size": 295943,
+   "fetched_at": 1798517226
   },
   "https://ginkgo.tlog.mullvad.net": {
-   "size": 11371,
-   "fetched_at": 1798430829
+   "size": 11562,
+   "fetched_at": 1798517228
   }
  },
  "index": [
   {
    "log": "log2025-1",
    "url": "https://log2025-1.rekor.sigstore.dev/api/v2",
-   "entries": 423545600,
-   "newest": 1798430829,
-   "updated": 1798430899
+   "entries": 431900672,
+   "newest": 1798515429,
+   "updated": 1798515540
   },
   {
    "log": "rekor-v1",
    "url": "https://rekor.sigstore.dev",
-   "entries": 4597314253,
-   "newest": 1798340168,
-   "updated": 1798360455
+   "entries": 4609695637,
+   "newest": 1798423772,
+   "updated": 1798444535
   }
  ],
  "sites": [
+  {
+   "host": "chiost.ro",
+   "canonical": "canonical/.ro.chiost",
+   "enrollment_hash": "ecf0ece0b7d6f674b8ff36b85c194efc72d708b889adff2ad37836b152dfc7d1",
+   "bundles": {
+    "current": "ok",
+    "previous": "FETCH_ERROR 404"
+   },
+   "bundle_used": "current",
+   "enrollment": {
+    "type": "sigstore",
+    "enrollment_schema": 1,
+    "claims": {
+     "2.5.29.17": "^https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/",
+     "1.3.6.1.4.1.57264.1.8": "https://token.actions.githubusercontent.com"
+    },
+    "max_age": 15552000
+   },
+   "manifest": {
+    "version": "0.2.1",
+    "files": 368,
+    "wasm": 0,
+    "default_csp": "default-src 'none'; script-src 'self'; style-src 'self'; object-src 'none'; worker-src 'self'; sandbox allow-scripts allow-same-origin allow-forms allow-popups allow-modals allow-downloads; img-src 'self' data: blob: https:; media-src blob:; connect-src 'self'; frame-src 'self' blob: https:; base-uri 'none'; form-action 'none'; frame-ancestors 'self'",
+    "extra_csp": 0
+   },
+   "valid_until": 1814045880,
+   "transparency": {
+    "sigstore": {
+     "signers": [
+      {
+       "issuer": "https://token.actions.githubusercontent.com",
+       "build_signer": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
+       "runner": "github-hosted",
+       "repo": "https://github.com/lsd-cat/chiostro",
+       "sha": "c361998ae0e99a80b45ea43d0f7a1c56df3f1b9f",
+       "ref": "refs/tags/0.2.1",
+       "build_config": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
+       "trigger": "push",
+       "run": "https://github.com/lsd-cat/chiostro/actions/runs/52390904508/attempts/1",
+       "identity": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
+       "identity_kind": "uri",
+       "not_before": "2026-12-28T21:38:00.000Z",
+       "workflow": {
+        "repo": "https://github.com/lsd-cat/chiostro",
+        "file": "https://github.com/lsd-cat/chiostro/blob/refs/tags/0.2.1/.github/workflows/release.yml",
+        "runs": "https://github.com/lsd-cat/chiostro/actions/workflows/release.yml"
+       }
+      }
+     ],
+     "entries": [
+      {
+       "log_url": "https://log2025-1.rekor.sigstore.dev",
+       "log_index": "430147012",
+       "found": null
+      }
+     ],
+     "by_hash": {
+      "current": []
+     },
+     "history": {
+      "total": 2,
+      "entries": [
+       {
+        "log": "log2025-1",
+        "log_index": 430147012,
+        "time": 1798493880,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "lsd-cat/chiostro",
+         "1.3.6.1.4.1.57264.1.6": "refs/tags/0.2.1",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/chiostro",
+         "1.3.6.1.4.1.57264.1.14": "refs/tags/0.2.1",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/chiostro@1452608776:ref:refs/tags/0.2.1"
+        }
+       },
+       {
+        "log": "log2025-1",
+        "log_index": 428843135,
+        "time": 1798465278,
+        "kind": "hashedrekord",
+        "issuer": "https://token.actions.githubusercontent.com",
+        "identity": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.0",
+        "ext": {
+         "1.3.6.1.4.1.57264.1.2": "push",
+         "1.3.6.1.4.1.57264.1.4": "release",
+         "1.3.6.1.4.1.57264.1.5": "lsd-cat/chiostro",
+         "1.3.6.1.4.1.57264.1.6": "refs/tags/0.2.0",
+         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.0",
+         "1.3.6.1.4.1.57264.1.11": "github-hosted",
+         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/chiostro",
+         "1.3.6.1.4.1.57264.1.14": "refs/tags/0.2.0",
+         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
+         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.0",
+         "1.3.6.1.4.1.57264.1.20": "push",
+         "1.3.6.1.4.1.57264.1.22": "public",
+         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/chiostro@1452608776:ref:refs/tags/0.2.0"
+        }
+       }
+      ]
+     }
+    }
+   },
+   "signed_at": 1798493880
+  },
   {
    "host": "dev.wallet.naito.one",
    "canonical": "canonical/.one.naito.wallet.dev",
@@ -62,15 +176,15 @@
      "DsfhaEMRmxIDd6c5E6xqy8LQPYJDLiw2uEGwmpWEHyU": "https://seasalp.glasklar.is"
     }
    },
-   "signed_at": 1798417150,
+   "signed_at": 1798505634,
    "manifest": {
-    "version": "1.3.1.83.1",
-    "files": 265,
-    "wasm": 3,
+    "version": "1.4.1.94.1",
+    "files": 266,
+    "wasm": 7,
     "default_csp": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
     "extra_csp": 0
    },
-   "valid_until": 1813969150,
+   "valid_until": 1814057634,
    "transparency": {
     "sigsum": [
      {
@@ -78,19 +192,61 @@
       "signer_key_hash": "bacc67dcbb4156e4ce31a68964f5b512642d6cbb5b67e66761b44641b1cffc1e",
       "log_key_hash": "44ad38f8226ff9bd27629a41e55df727308d0a1cd8a2c31d3170048ac1dd22a1",
       "log_url": "https://seasalp.glasklar.is",
-      "leaf_index": 98957,
-      "tree_size": 98958,
+      "leaf_index": 99525,
+      "tree_size": 99526,
       "cosignatures": 12,
-      "leaf_url": "https://seasalp.glasklar.is/get-leaves/98957/98958",
+      "leaf_url": "https://seasalp.glasklar.is/get-leaves/99525/99526",
       "in_log": true,
       "history": [
        {
+        "log_url": "https://ginkgo.tlog.mullvad.net",
+        "size": 11562,
+        "leaves": [
+         [
+          11445,
+          "78546a3cea73fc14572194c69a8ba3dc967c09bd9e530263523bb6b7d16e2adc"
+         ],
+         [
+          11463,
+          "9bb1006cdf852855d5caf4b360a77e82148daa5bb91974c07092f84420f52255"
+         ],
+         [
+          11501,
+          "4ff05f3b3b8ef1c2ee6357cbfe8456f45a0cca6098d08e27c5c3d8e95f18ad95"
+         ],
+         [
+          11521,
+          "c83fac803db90db5e20ff20c8bccb8f69700a61a8f50778e487291d8af6247c6"
+         ]
+        ]
+       },
+       {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 99045,
+        "size": 99602,
         "leaves": [
          [
           98957,
           "c359c4644478e9d80266b701e106ba1cbd4fb0dc5412c48abc364c7f9482198c"
+         ],
+         [
+          99358,
+          "8cfcec134ffd74e29e561c87c6f69f430c652448fc131547267a090a898ee56c"
+         ],
+         [
+          99416,
+          "170f72604b5c5b8643adb4e0ff0c79b603862bca8b578906391d0e9a018fadf6"
+         ],
+         [
+          99455,
+          "47147c9f09d4c09da634d3e1a8d90ac9ff364c2cf130a5e90c3c2f306d6f74e5"
+         ],
+         [
+          99471,
+          "b5cc3991a8c0969a1c14da948f57a9cd91aafac2ddc68fb0d54f791fbe6ca311"
+         ],
+         [
+          99525,
+          "b093fce7884e7a5bd4bab067294d1eebf650b5d95657cbff6037c1d30b7c9482"
          ]
         ]
        }
@@ -563,10 +719,10 @@
    "canonical": "canonical/.tech.webcat.demo.enrollment-error",
    "enrollment_hash": "49278ed1c0dce64b6f417ef47ef8c464caaaa66896f1bf903c170b90cc85af18",
    "bundles": {
-    "current": "ok",
+    "current": "MALFORMED",
     "previous": "MALFORMED"
    },
-   "error": "ENROLLMENT_MISMATCH"
+   "error": "MALFORMED"
   },
   {
    "host": "git.legoktm.com",
@@ -912,7 +1068,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11371,
+        "size": 11562,
         "leaves": [
          [
           3552,
@@ -922,7 +1078,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 99045,
+        "size": 99602,
         "leaves": [
          [
           58866,
@@ -1296,11 +1452,11 @@
    "canonical": "canonical/.us.librelinker",
    "enrollment_hash": "6ff2d49cba0c3f265ff0fe12f902d67c82be635bdbd42f613ff0ce6dedbbe8a6",
    "bundles": {
-    "current": "FETCH_ERROR 502",
-    "previous": "FETCH_ERROR 502"
+    "current": "FETCH_ERROR 525",
+    "previous": "FETCH_ERROR 525"
    },
    "error": "FETCH_ERROR",
-   "detail": "502"
+   "detail": "525"
   },
   {
    "host": "lsd.cat",
@@ -1476,62 +1632,10 @@
    "canonical": "canonical/.tech.webcat.demo.manifest-error",
    "enrollment_hash": "dd8be8c859a0995a8326a19e145e2756c0c9bd98df88be501bdd73a4b17d67b0",
    "bundles": {
-    "current": "ok",
+    "current": "MALFORMED",
     "previous": "MALFORMED"
    },
-   "bundle_used": "current",
-   "enrollment": {
-    "type": "sigsum",
-    "policy": "AAECBEZEryq9QPSJWgA7yjUPnVkSqzAaScd_E-W22QXCCl_mHCX4pExjVFfi45HR77yn1MKVGgrvBiJaiB5GuYlirGwoySpaOgVNMXyG_C7ranqyBU1iFxANC-Z97Vt0MjxYBkBBAYE",
-    "signers": [
-     "OPJGpmG8sbHwKWdVXab7ipqos5x-X7tMPGCkCTm-dvk",
-     "HW76ayXkE6Fa45m1qXPQhKuhgwMLDh5fCV14xyUi-h4"
-    ],
-    "threshold": 1,
-    "max_age": 15552000,
-    "cas_url": "https://cas.webcat.tech",
-    "logs": {
-     "RkSvKr1A9IlaADvKNQ-dWRKrMBpJx38T5bbZBcIKX-Y": "https://test.sigsum.org/barreleye"
-    }
-   },
-   "signed_at": 1771866477,
-   "manifest": {
-    "name": "https://github.com/freedomofpress/webcat-demo-manifest-error",
-    "version": "0.1",
-    "files": 1,
-    "wasm": 0,
-    "default_csp": "default-src 'none';",
-    "extra_csp": 0
-   },
-   "error": "VERIFY_FAILED",
-   "detail": "Error: invalid message signature",
-   "transparency": {
-    "sigsum": [
-     {
-      "signer": "OPJGpmG8sbHwKWdVXab7ipqos5x-X7tMPGCkCTm-dvk",
-      "signer_key_hash": "d8e1fee37a0253fbede4674663429a9abf10fd8cf389109e4b1602160075a366",
-      "log_key_hash": "4e89cc51651f0d95f3c6127c15e1a42e3ddf7046c5b17b752689c402e773bb4d",
-      "log_url": "https://test.sigsum.org/barreleye",
-      "leaf_index": 161799,
-      "tree_size": 161800,
-      "cosignatures": 10,
-      "leaf_url": "https://test.sigsum.org/barreleye/get-leaves/161799/161800",
-      "in_log": false,
-      "history": [
-       {
-        "log_url": "https://test.sigsum.org/barreleye",
-        "size": 295877,
-        "leaves": [
-         [
-          161799,
-          "aae10486412c2756446385a15f2ddbd353eee6ee2c6540b894cc3ba2ec8b1061"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
-   }
+   "error": "MALFORMED"
   },
   {
    "host": "micrographia.llc",
@@ -1581,7 +1685,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 295877,
+        "size": 295943,
         "leaves": [
          [
           204430,
@@ -1722,7 +1826,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11371,
+        "size": 11562,
         "leaves": [
          [
           3732,
@@ -1768,7 +1872,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 99045,
+        "size": 99602,
         "leaves": [
          [
           60281,
@@ -1865,7 +1969,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11371,
+        "size": 11562,
         "leaves": [
          [
           4447,
@@ -1879,7 +1983,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 99045,
+        "size": 99602,
         "leaves": [
          [
           67013,
