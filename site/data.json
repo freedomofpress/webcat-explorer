@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-30T04:25:51.549Z",
+ "generated_at": "2026-12-31T04:25:32.366Z",
  "block": {
   "chain_id": "webcat-test-02",
-  "height": "439157",
-  "time": "2026-12-30T04:00:55.803049021Z",
-  "app_hash": "0f424abcca02b37534e2ad296b5675083e739ce506c7280345c068ad8b09f0bb",
+  "height": "440572",
+  "time": "2026-12-31T04:00:08.854780124Z",
+  "app_hash": "9864e4e4e46b1c75f189f916c6229ac354af5163c80428050e9583bac71f9509",
   "canonical_root_hash": "44e2c9def03c9e474edfababaaaaddde57784de73fe9ed3140b377d925f1da7a",
   "signed_power": "3/3"
  },
  "logs": {
   "https://seasalp.glasklar.is": {
-   "size": 100162,
-   "fetched_at": 1798603624
+   "size": 100769,
+   "fetched_at": 1798690023
   },
   "https://test.sigsum.org/barreleye": {
-   "size": 296166,
-   "fetched_at": 1798603627
+   "size": 296283,
+   "fetched_at": 1798690026
   },
   "https://ginkgo.tlog.mullvad.net": {
-   "size": 11746,
-   "fetched_at": 1798603629
+   "size": 11984,
+   "fetched_at": 1798690028
   }
  },
  "index": [
   {
    "log": "log2025-1",
    "url": "https://log2025-1.rekor.sigstore.dev/api/v2",
-   "entries": 455118848,
-   "newest": 1798603630,
-   "updated": 1798603755
+   "entries": 473449216,
+   "newest": 1798690029,
+   "updated": 1798690156
   },
   {
    "log": "rekor-v1",
    "url": "https://rekor.sigstore.dev",
-   "entries": 4618611600,
-   "newest": 1798498761,
-   "updated": 1798529687
+   "entries": 4636376036,
+   "newest": 1798573294,
+   "updated": 1798618495
   }
  ],
  "sites": [
@@ -200,7 +200,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11746,
+        "size": 11984,
         "leaves": [
          [
           11445,
@@ -226,7 +226,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 100162,
+        "size": 100769,
         "leaves": [
          [
           98957,
@@ -723,10 +723,10 @@
    "canonical": "canonical/.tech.webcat.demo.enrollment-error",
    "enrollment_hash": "49278ed1c0dce64b6f417ef47ef8c464caaaa66896f1bf903c170b90cc85af18",
    "bundles": {
-    "current": "MALFORMED",
+    "current": "ok",
     "previous": "MALFORMED"
    },
-   "error": "MALFORMED"
+   "error": "ENROLLMENT_MISMATCH"
   },
   {
    "host": "git.legoktm.com",
@@ -1072,7 +1072,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11746,
+        "size": 11984,
         "leaves": [
          [
           3552,
@@ -1082,7 +1082,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 100162,
+        "size": 100769,
         "leaves": [
          [
           58866,
@@ -1456,11 +1456,69 @@
    "canonical": "canonical/.us.librelinker",
    "enrollment_hash": "6ff2d49cba0c3f265ff0fe12f902d67c82be635bdbd42f613ff0ce6dedbbe8a6",
    "bundles": {
-    "current": "FETCH_ERROR The operation was aborted due to timeout",
-    "previous": "FETCH_ERROR The operation was aborted due to timeout"
+    "current": "ok",
+    "previous": "FETCH_ERROR 404"
    },
-   "error": "FETCH_ERROR",
-   "detail": "The operation was aborted due to timeout"
+   "bundle_used": "current",
+   "enrollment": {
+    "type": "sigsum",
+    "policy": "AAECBEZEryq9QPSJWgA7yjUPnVkSqzAaScd_E-W22QXCCl_mHCX4pExjVFfi45HR77yn1MKVGgrvBiJaiB5GuYlirGwoySpaOgVNMXyG_C7ranqyBU1iFxANC-Z97Vt0MjxYBkBBAYE",
+    "signers": [
+     "pcGd5NjF4mFX6LOXsl4Q-2ZJ5owvFC1C5eR-ar9hdk0",
+     "1K5aXf2rSjfDGkUuU26Y2ptxdtxC78D7TdCYwpsTeeA"
+    ],
+    "threshold": 1,
+    "max_age": 15552000,
+    "cas_url": "https://cas.demoelement.com",
+    "logs": {
+     "RkSvKr1A9IlaADvKNQ-dWRKrMBpJx38T5bbZBcIKX-Y": "https://test.sigsum.org/barreleye"
+    }
+   },
+   "signed_at": 1798665079,
+   "manifest": {
+    "name": "https://codeberg.org/LTC-GT/LibreLinker",
+    "version": "v1.0.2",
+    "files": 55,
+    "wasm": 0,
+    "default_csp": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; worker-src 'none'; img-src 'self' data: https://queue.simpleanalyticscdn.com; connect-src 'self' https://api.emailjs.com https://queue.simpleanalyticscdn.com; font-src 'self'; manifest-src 'self'; form-action 'self'; frame-ancestors 'self'; base-uri 'self'",
+    "extra_csp": 0
+   },
+   "valid_until": 1814217079,
+   "transparency": {
+    "sigsum": [
+     {
+      "signer": "pcGd5NjF4mFX6LOXsl4Q-2ZJ5owvFC1C5eR-ar9hdk0",
+      "signer_key_hash": "5d6da554ea3115a3277a1b8b9375ff6afdc5438ca939e04d1d709a398db4bfd9",
+      "log_key_hash": "4e89cc51651f0d95f3c6127c15e1a42e3ddf7046c5b17b752689c402e773bb4d",
+      "log_url": "https://test.sigsum.org/barreleye",
+      "leaf_index": 296251,
+      "tree_size": 296252,
+      "cosignatures": 15,
+      "leaf_url": "https://test.sigsum.org/barreleye/get-leaves/296251/296252",
+      "in_log": true,
+      "history": [
+       {
+        "log_url": "https://test.sigsum.org/barreleye",
+        "size": 296283,
+        "leaves": [
+         [
+          239075,
+          "a5c4a9d2b59e9680835c4527c7b722b530a674cf6c62efca0c21599070171f18"
+         ],
+         [
+          296249,
+          "f8815363a3f3434b4f1d153d3cc94fe08a43c512fffc3136bfbd3ea7205f8aa7"
+         ],
+         [
+          296251,
+          "3f41d0e8420d413a58b95ce8e8affd9e88c9cafcaec0c831f53dda3261298b73"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "host": "lsd.cat",
@@ -1689,7 +1747,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 296166,
+        "size": 296283,
         "leaves": [
          [
           204430,
@@ -1830,7 +1888,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11746,
+        "size": 11984,
         "leaves": [
          [
           3732,
@@ -1876,7 +1934,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 100162,
+        "size": 100769,
         "leaves": [
          [
           60281,
@@ -1973,7 +2031,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11746,
+        "size": 11984,
         "leaves": [
          [
           4447,
@@ -1987,7 +2045,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 100162,
+        "size": 100769,
         "leaves": [
          [
           67013,
@@ -2063,20 +2121,20 @@
       "current": [],
       "previous": [
        {
-        "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
-       },
-       {
-        "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
-       },
-       {
         "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
        },
        {
         "uuid": "108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6"
+       },
+       {
+        "uuid": "108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a93551e0afbf78aa8b870c9bf59e7c6c2f7e605c539c73878f926ab2f5174bc3a"
+       },
+       {
+        "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
        }
       ]
      },
