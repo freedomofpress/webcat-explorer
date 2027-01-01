@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-31T04:25:32.366Z",
+ "generated_at": "2027-01-01T04:25:28.909Z",
  "block": {
   "chain_id": "webcat-test-02",
-  "height": "440572",
-  "time": "2026-12-31T04:00:08.854780124Z",
-  "app_hash": "9864e4e4e46b1c75f189f916c6229ac354af5163c80428050e9583bac71f9509",
+  "height": "441990",
+  "time": "2027-01-01T04:00:27.640812075Z",
+  "app_hash": "7a57a30b3a3d169e73e350ec6e0fd41b1db1184a9bf0512ec9e2181851543de2",
   "canonical_root_hash": "44e2c9def03c9e474edfababaaaaddde57784de73fe9ed3140b377d925f1da7a",
   "signed_power": "3/3"
  },
  "logs": {
   "https://seasalp.glasklar.is": {
-   "size": 100769,
-   "fetched_at": 1798690023
+   "size": 101380,
+   "fetched_at": 1798776423
   },
   "https://test.sigsum.org/barreleye": {
-   "size": 296283,
-   "fetched_at": 1798690026
+   "size": 296353,
+   "fetched_at": 1798776426
   },
   "https://ginkgo.tlog.mullvad.net": {
-   "size": 11984,
-   "fetched_at": 1798690028
+   "size": 12239,
+   "fetched_at": 1798776428
   }
  },
  "index": [
   {
    "log": "log2025-1",
    "url": "https://log2025-1.rekor.sigstore.dev/api/v2",
-   "entries": 473449216,
-   "newest": 1798690029,
-   "updated": 1798690156
+   "entries": 496617216,
+   "newest": 1798776428,
+   "updated": 1798776524
   },
   {
    "log": "rekor-v1",
    "url": "https://rekor.sigstore.dev",
-   "entries": 4636376036,
-   "newest": 1798573294,
-   "updated": 1798618495
+   "entries": 4652778570,
+   "newest": 1798634065,
+   "updated": 1798706503
   }
  ],
  "sites": [
@@ -44,114 +44,11 @@
    "canonical": "canonical/.ro.chiost",
    "enrollment_hash": "ecf0ece0b7d6f674b8ff36b85c194efc72d708b889adff2ad37836b152dfc7d1",
    "bundles": {
-    "current": "ok",
+    "current": "FETCH_ERROR fetch failed",
     "previous": "FETCH_ERROR 404"
    },
-   "bundle_used": "current",
-   "enrollment": {
-    "type": "sigstore",
-    "enrollment_schema": 1,
-    "claims": {
-     "2.5.29.17": "^https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/",
-     "1.3.6.1.4.1.57264.1.8": "https://token.actions.githubusercontent.com"
-    },
-    "max_age": 15552000
-   },
-   "manifest": {
-    "version": "0.2.1",
-    "files": 368,
-    "wasm": 0,
-    "default_csp": "default-src 'none'; script-src 'self'; style-src 'self'; object-src 'none'; worker-src 'self'; sandbox allow-scripts allow-same-origin allow-forms allow-popups allow-modals allow-downloads; img-src 'self' data: blob: https:; media-src blob:; connect-src 'self'; frame-src 'self' blob: https:; base-uri 'none'; form-action 'none'; frame-ancestors 'self'",
-    "extra_csp": 0
-   },
-   "valid_until": 1814045880,
-   "transparency": {
-    "sigstore": {
-     "signers": [
-      {
-       "issuer": "https://token.actions.githubusercontent.com",
-       "build_signer": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
-       "runner": "github-hosted",
-       "repo": "https://github.com/lsd-cat/chiostro",
-       "sha": "c361998ae0e99a80b45ea43d0f7a1c56df3f1b9f",
-       "ref": "refs/tags/0.2.1",
-       "build_config": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
-       "trigger": "push",
-       "run": "https://github.com/lsd-cat/chiostro/actions/runs/52390904508/attempts/1",
-       "identity": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
-       "identity_kind": "uri",
-       "not_before": "2026-12-28T21:38:00.000Z",
-       "workflow": {
-        "repo": "https://github.com/lsd-cat/chiostro",
-        "file": "https://github.com/lsd-cat/chiostro/blob/refs/tags/0.2.1/.github/workflows/release.yml",
-        "runs": "https://github.com/lsd-cat/chiostro/actions/workflows/release.yml"
-       }
-      }
-     ],
-     "entries": [
-      {
-       "log_url": "https://log2025-1.rekor.sigstore.dev",
-       "log_index": "430147012",
-       "found": null
-      }
-     ],
-     "by_hash": {
-      "current": []
-     },
-     "history": {
-      "total": 2,
-      "entries": [
-       {
-        "log": "log2025-1",
-        "log_index": 430147012,
-        "time": 1798493880,
-        "kind": "hashedrekord",
-        "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
-        "ext": {
-         "1.3.6.1.4.1.57264.1.2": "push",
-         "1.3.6.1.4.1.57264.1.4": "release",
-         "1.3.6.1.4.1.57264.1.5": "lsd-cat/chiostro",
-         "1.3.6.1.4.1.57264.1.6": "refs/tags/0.2.1",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
-         "1.3.6.1.4.1.57264.1.11": "github-hosted",
-         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/chiostro",
-         "1.3.6.1.4.1.57264.1.14": "refs/tags/0.2.1",
-         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
-         "1.3.6.1.4.1.57264.1.20": "push",
-         "1.3.6.1.4.1.57264.1.22": "public",
-         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/chiostro@1452608776:ref:refs/tags/0.2.1"
-        }
-       },
-       {
-        "log": "log2025-1",
-        "log_index": 428843135,
-        "time": 1798465278,
-        "kind": "hashedrekord",
-        "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.0",
-        "ext": {
-         "1.3.6.1.4.1.57264.1.2": "push",
-         "1.3.6.1.4.1.57264.1.4": "release",
-         "1.3.6.1.4.1.57264.1.5": "lsd-cat/chiostro",
-         "1.3.6.1.4.1.57264.1.6": "refs/tags/0.2.0",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.0",
-         "1.3.6.1.4.1.57264.1.11": "github-hosted",
-         "1.3.6.1.4.1.57264.1.12": "https://github.com/lsd-cat/chiostro",
-         "1.3.6.1.4.1.57264.1.14": "refs/tags/0.2.0",
-         "1.3.6.1.4.1.57264.1.16": "https://github.com/lsd-cat",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.0",
-         "1.3.6.1.4.1.57264.1.20": "push",
-         "1.3.6.1.4.1.57264.1.22": "public",
-         "1.3.6.1.4.1.57264.1.24": "repo:lsd-cat@66009328/chiostro@1452608776:ref:refs/tags/0.2.0"
-        }
-       }
-      ]
-     }
-    }
-   },
-   "signed_at": 1798493880
+   "error": "FETCH_ERROR",
+   "detail": "fetch failed"
   },
   {
    "host": "dev.wallet.naito.one",
@@ -200,7 +97,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11984,
+        "size": 12239,
         "leaves": [
          [
           11445,
@@ -226,7 +123,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 100769,
+        "size": 101380,
         "leaves": [
          [
           98957,
@@ -1072,7 +969,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11984,
+        "size": 12239,
         "leaves": [
          [
           3552,
@@ -1082,7 +979,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 100769,
+        "size": 101380,
         "leaves": [
          [
           58866,
@@ -1499,7 +1396,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 296283,
+        "size": 296353,
         "leaves": [
          [
           239075,
@@ -1747,7 +1644,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 296283,
+        "size": 296353,
         "leaves": [
          [
           204430,
@@ -1888,7 +1785,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11984,
+        "size": 12239,
         "leaves": [
          [
           3732,
@@ -1934,7 +1831,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 100769,
+        "size": 101380,
         "leaves": [
          [
           60281,
@@ -2031,7 +1928,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 11984,
+        "size": 12239,
         "leaves": [
          [
           4447,
@@ -2045,7 +1942,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 100769,
+        "size": 101380,
         "leaves": [
          [
           67013,
