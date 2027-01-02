@@ -1,41 +1,41 @@
 {
- "generated_at": "2027-01-01T04:25:28.909Z",
+ "generated_at": "2027-01-02T04:24:11.869Z",
  "block": {
   "chain_id": "webcat-test-02",
-  "height": "441990",
-  "time": "2027-01-01T04:00:27.640812075Z",
-  "app_hash": "7a57a30b3a3d169e73e350ec6e0fd41b1db1184a9bf0512ec9e2181851543de2",
+  "height": "443408",
+  "time": "2027-01-02T04:00:34.277692606Z",
+  "app_hash": "1b60c18311eab81988f8cf0db6834ae4b82b95a131aab8b9e4beed6d6018e6a7",
   "canonical_root_hash": "44e2c9def03c9e474edfababaaaaddde57784de73fe9ed3140b377d925f1da7a",
   "signed_power": "3/3"
  },
  "logs": {
   "https://seasalp.glasklar.is": {
-   "size": 101380,
-   "fetched_at": 1798776423
+   "size": 102072,
+   "fetched_at": 1798862823
   },
   "https://test.sigsum.org/barreleye": {
-   "size": 296353,
-   "fetched_at": 1798776426
+   "size": 296733,
+   "fetched_at": 1798862825
   },
   "https://ginkgo.tlog.mullvad.net": {
-   "size": 12239,
-   "fetched_at": 1798776428
+   "size": 12552,
+   "fetched_at": 1798862827
   }
  },
  "index": [
   {
    "log": "log2025-1",
    "url": "https://log2025-1.rekor.sigstore.dev/api/v2",
-   "entries": 496617216,
-   "newest": 1798776428,
-   "updated": 1798776524
+   "entries": 511393536,
+   "newest": 1798862828,
+   "updated": 1798862842
   },
   {
    "log": "rekor-v1",
    "url": "https://rekor.sigstore.dev",
-   "entries": 4652778570,
-   "newest": 1798634065,
-   "updated": 1798706503
+   "entries": 4667611495,
+   "newest": 1798705065,
+   "updated": 1798795814
   }
  ],
  "sites": [
@@ -44,11 +44,66 @@
    "canonical": "canonical/.ro.chiost",
    "enrollment_hash": "ecf0ece0b7d6f674b8ff36b85c194efc72d708b889adff2ad37836b152dfc7d1",
    "bundles": {
-    "current": "FETCH_ERROR fetch failed",
+    "current": "ok",
     "previous": "FETCH_ERROR 404"
    },
-   "error": "FETCH_ERROR",
-   "detail": "fetch failed"
+   "bundle_used": "current",
+   "enrollment": {
+    "type": "sigstore",
+    "enrollment_schema": 1,
+    "claims": {
+     "2.5.29.17": "^https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/",
+     "1.3.6.1.4.1.57264.1.8": "https://token.actions.githubusercontent.com"
+    },
+    "max_age": 15552000
+   },
+   "manifest": {
+    "version": "0.2.1",
+    "files": 368,
+    "wasm": 0,
+    "default_csp": "default-src 'none'; script-src 'self'; style-src 'self'; object-src 'none'; worker-src 'self'; sandbox allow-scripts allow-same-origin allow-forms allow-popups allow-modals allow-downloads; img-src 'self' data: blob: https:; media-src blob:; connect-src 'self'; frame-src 'self' blob: https:; base-uri 'none'; form-action 'none'; frame-ancestors 'self'",
+    "extra_csp": 0
+   },
+   "valid_until": 1814045880,
+   "transparency": {
+    "sigstore": {
+     "signers": [
+      {
+       "issuer": "https://token.actions.githubusercontent.com",
+       "build_signer": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
+       "runner": "github-hosted",
+       "repo": "https://github.com/lsd-cat/chiostro",
+       "sha": "c361998ae0e99a80b45ea43d0f7a1c56df3f1b9f",
+       "ref": "refs/tags/0.2.1",
+       "build_config": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
+       "trigger": "push",
+       "run": "https://github.com/lsd-cat/chiostro/actions/runs/52390904508/attempts/1",
+       "identity": "https://github.com/lsd-cat/chiostro/.github/workflows/release.yml@refs/tags/0.2.1",
+       "identity_kind": "uri",
+       "not_before": "2026-12-28T21:38:00.000Z",
+       "workflow": {
+        "repo": "https://github.com/lsd-cat/chiostro",
+        "file": "https://github.com/lsd-cat/chiostro/blob/refs/tags/0.2.1/.github/workflows/release.yml",
+        "runs": "https://github.com/lsd-cat/chiostro/actions/workflows/release.yml"
+       }
+      }
+     ],
+     "entries": [
+      {
+       "log_url": "https://log2025-1.rekor.sigstore.dev",
+       "log_index": "430147012",
+       "found": null
+      }
+     ],
+     "by_hash": {
+      "current": []
+     },
+     "history": {
+      "error": "busy, retry shortly"
+     }
+    }
+   },
+   "signed_at": 1798493880
   },
   {
    "host": "dev.wallet.naito.one",
@@ -97,7 +152,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 12239,
+        "size": 12552,
         "leaves": [
          [
           11445,
@@ -123,7 +178,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 101380,
+        "size": 102072,
         "leaves": [
          [
           98957,
@@ -620,10 +675,10 @@
    "canonical": "canonical/.tech.webcat.demo.enrollment-error",
    "enrollment_hash": "49278ed1c0dce64b6f417ef47ef8c464caaaa66896f1bf903c170b90cc85af18",
    "bundles": {
-    "current": "ok",
+    "current": "MALFORMED",
     "previous": "MALFORMED"
    },
-   "error": "ENROLLMENT_MISMATCH"
+   "error": "MALFORMED"
   },
   {
    "host": "git.legoktm.com",
@@ -969,7 +1024,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 12239,
+        "size": 12552,
         "leaves": [
          [
           3552,
@@ -979,7 +1034,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 101380,
+        "size": 102072,
         "leaves": [
          [
           58866,
@@ -1396,7 +1451,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 296353,
+        "size": 296733,
         "leaves": [
          [
           239075,
@@ -1644,7 +1699,7 @@
       "history": [
        {
         "log_url": "https://test.sigsum.org/barreleye",
-        "size": 296353,
+        "size": 296733,
         "leaves": [
          [
           204430,
@@ -1730,8 +1785,7 @@
       ]
      },
      "history": {
-      "total": 0,
-      "entries": []
+      "error": "busy, retry shortly"
      }
     }
    },
@@ -1785,7 +1839,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 12239,
+        "size": 12552,
         "leaves": [
          [
           3732,
@@ -1831,7 +1885,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 101380,
+        "size": 102072,
         "leaves": [
          [
           60281,
@@ -1928,7 +1982,7 @@
       "history": [
        {
         "log_url": "https://ginkgo.tlog.mullvad.net",
-        "size": 12239,
+        "size": 12552,
         "leaves": [
          [
           4447,
@@ -1942,7 +1996,7 @@
        },
        {
         "log_url": "https://seasalp.glasklar.is",
-        "size": 101380,
+        "size": 102072,
         "leaves": [
          [
           67013,
@@ -2018,10 +2072,6 @@
       "current": [],
       "previous": [
        {
-        "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
-        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
-       },
-       {
         "uuid": "108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a72e3dad5c4fe76f6879e5a3fcb803df2f768e08d4e01dc43fcb1a1c8a4f935a6"
        },
@@ -2032,6 +2082,10 @@
        {
         "uuid": "108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2",
         "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677ae2efc2f9207331fc2c1f159161966409fe9b49ceec013ce3de88f05591a795c2"
+       },
+       {
+        "uuid": "108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96",
+        "url": "https://search.sigstore.dev/?uuid=108e9186e8c5677a5bfbb343b245ebe6626023e42ccd75be97183ef6a848bfe796ee8ae61d374d96"
        }
       ]
      },
@@ -2131,152 +2185,7 @@
       "previous": []
      },
      "history": {
-      "total": 6,
-      "entries": [
-       {
-        "log": "log2025-1",
-        "log_index": 416177772,
-        "time": 1798399234,
-        "kind": "hashedrekord",
-        "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.5",
-        "ext": {
-         "1.3.6.1.4.1.57264.1.2": "push",
-         "1.3.6.1.4.1.57264.1.4": "Build and sign for WEBCAT",
-         "1.3.6.1.4.1.57264.1.5": "osservatorionessuno/uploader",
-         "1.3.6.1.4.1.57264.1.6": "refs/tags/v0.5",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.5",
-         "1.3.6.1.4.1.57264.1.11": "github-hosted",
-         "1.3.6.1.4.1.57264.1.12": "https://github.com/osservatorionessuno/uploader",
-         "1.3.6.1.4.1.57264.1.14": "refs/tags/v0.5",
-         "1.3.6.1.4.1.57264.1.16": "https://github.com/osservatorionessuno",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.5",
-         "1.3.6.1.4.1.57264.1.20": "push",
-         "1.3.6.1.4.1.57264.1.22": "public",
-         "1.3.6.1.4.1.57264.1.24": "repo:osservatorionessuno@139704480/uploader@1391015579:ref:refs/tags/v0.5"
-        }
-       },
-       {
-        "log": "rekor-v1",
-        "log_index": 2982234914,
-        "time": 1790597463,
-        "kind": "hashedrekord",
-        "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.4",
-        "ext": {
-         "1.3.6.1.4.1.57264.1.2": "push",
-         "1.3.6.1.4.1.57264.1.4": "Build and sign for WEBCAT",
-         "1.3.6.1.4.1.57264.1.5": "osservatorionessuno/uploader",
-         "1.3.6.1.4.1.57264.1.6": "refs/tags/v0.4",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.4",
-         "1.3.6.1.4.1.57264.1.11": "github-hosted",
-         "1.3.6.1.4.1.57264.1.12": "https://github.com/osservatorionessuno/uploader",
-         "1.3.6.1.4.1.57264.1.14": "refs/tags/v0.4",
-         "1.3.6.1.4.1.57264.1.16": "https://github.com/osservatorionessuno",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.4",
-         "1.3.6.1.4.1.57264.1.20": "push",
-         "1.3.6.1.4.1.57264.1.22": "public",
-         "1.3.6.1.4.1.57264.1.24": "repo:osservatorionessuno@139704480/uploader@1391015579:ref:refs/tags/v0.4"
-        },
-        "search_url": "https://search.sigstore.dev/?logIndex=2982234914"
-       },
-       {
-        "log": "rekor-v1",
-        "log_index": 2982224246,
-        "time": 1790597360,
-        "kind": "hashedrekord",
-        "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.3",
-        "ext": {
-         "1.3.6.1.4.1.57264.1.2": "push",
-         "1.3.6.1.4.1.57264.1.4": "Build and sign for WEBCAT",
-         "1.3.6.1.4.1.57264.1.5": "osservatorionessuno/uploader",
-         "1.3.6.1.4.1.57264.1.6": "refs/tags/v0.3",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.3",
-         "1.3.6.1.4.1.57264.1.11": "github-hosted",
-         "1.3.6.1.4.1.57264.1.12": "https://github.com/osservatorionessuno/uploader",
-         "1.3.6.1.4.1.57264.1.14": "refs/tags/v0.3",
-         "1.3.6.1.4.1.57264.1.16": "https://github.com/osservatorionessuno",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.3",
-         "1.3.6.1.4.1.57264.1.20": "push",
-         "1.3.6.1.4.1.57264.1.22": "public",
-         "1.3.6.1.4.1.57264.1.24": "repo:osservatorionessuno@139704480/uploader@1391015579:ref:refs/tags/v0.3"
-        },
-        "search_url": "https://search.sigstore.dev/?logIndex=2982224246"
-       },
-       {
-        "log": "rekor-v1",
-        "log_index": 2981973443,
-        "time": 1790595053,
-        "kind": "hashedrekord",
-        "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.2",
-        "ext": {
-         "1.3.6.1.4.1.57264.1.2": "push",
-         "1.3.6.1.4.1.57264.1.4": "Build and sign for WEBCAT",
-         "1.3.6.1.4.1.57264.1.5": "osservatorionessuno/uploader",
-         "1.3.6.1.4.1.57264.1.6": "refs/tags/v0.2",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.2",
-         "1.3.6.1.4.1.57264.1.11": "github-hosted",
-         "1.3.6.1.4.1.57264.1.12": "https://github.com/osservatorionessuno/uploader",
-         "1.3.6.1.4.1.57264.1.14": "refs/tags/v0.2",
-         "1.3.6.1.4.1.57264.1.16": "https://github.com/osservatorionessuno",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.2",
-         "1.3.6.1.4.1.57264.1.20": "push",
-         "1.3.6.1.4.1.57264.1.22": "private",
-         "1.3.6.1.4.1.57264.1.24": "repo:osservatorionessuno@139704480/uploader@1391015579:ref:refs/tags/v0.2"
-        },
-        "search_url": "https://search.sigstore.dev/?logIndex=2981973443"
-       },
-       {
-        "log": "rekor-v1",
-        "log_index": 2981970078,
-        "time": 1790595014,
-        "kind": "hashedrekord",
-        "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.2",
-        "ext": {
-         "1.3.6.1.4.1.57264.1.2": "push",
-         "1.3.6.1.4.1.57264.1.4": "Build and sign for WEBCAT",
-         "1.3.6.1.4.1.57264.1.5": "osservatorionessuno/uploader",
-         "1.3.6.1.4.1.57264.1.6": "refs/tags/v0.2",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.2",
-         "1.3.6.1.4.1.57264.1.11": "github-hosted",
-         "1.3.6.1.4.1.57264.1.12": "https://github.com/osservatorionessuno/uploader",
-         "1.3.6.1.4.1.57264.1.14": "refs/tags/v0.2",
-         "1.3.6.1.4.1.57264.1.16": "https://github.com/osservatorionessuno",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.2",
-         "1.3.6.1.4.1.57264.1.20": "push",
-         "1.3.6.1.4.1.57264.1.22": "private",
-         "1.3.6.1.4.1.57264.1.24": "repo:osservatorionessuno@139704480/uploader@1391015579:ref:refs/tags/v0.2"
-        },
-        "search_url": "https://search.sigstore.dev/?logIndex=2981970078"
-       },
-       {
-        "log": "rekor-v1",
-        "log_index": 2981940435,
-        "time": 1790594532,
-        "kind": "hashedrekord",
-        "issuer": "https://token.actions.githubusercontent.com",
-        "identity": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.2",
-        "ext": {
-         "1.3.6.1.4.1.57264.1.2": "push",
-         "1.3.6.1.4.1.57264.1.4": "Build and sign for WEBCAT",
-         "1.3.6.1.4.1.57264.1.5": "osservatorionessuno/uploader",
-         "1.3.6.1.4.1.57264.1.6": "refs/tags/v0.2",
-         "1.3.6.1.4.1.57264.1.9": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.2",
-         "1.3.6.1.4.1.57264.1.11": "github-hosted",
-         "1.3.6.1.4.1.57264.1.12": "https://github.com/osservatorionessuno/uploader",
-         "1.3.6.1.4.1.57264.1.14": "refs/tags/v0.2",
-         "1.3.6.1.4.1.57264.1.16": "https://github.com/osservatorionessuno",
-         "1.3.6.1.4.1.57264.1.18": "https://github.com/osservatorionessuno/uploader/.github/workflows/webcat.yml@refs/tags/v0.2",
-         "1.3.6.1.4.1.57264.1.20": "push",
-         "1.3.6.1.4.1.57264.1.22": "private",
-         "1.3.6.1.4.1.57264.1.24": "repo:osservatorionessuno@139704480/uploader@1391015579:ref:refs/tags/v0.2"
-        },
-        "search_url": "https://search.sigstore.dev/?logIndex=2981940435"
-       }
-      ]
+      "error": "busy, retry shortly"
      }
     }
    },
